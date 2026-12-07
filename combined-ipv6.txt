@@ -3,10 +3,10 @@
 #
 # Aggregated Blocklist for AbuseIPDB: A list of the most reported IP addresses.
 #
-# Last updated:           2026-12-07 20:33:43 UTC
+# Last updated:           2026-12-07 23:07:00 UTC
 # Confidence level:       ~100%
 # Filename:               abuseipdb-s100-1d.ipv4
-# Number of ips:          95875
+# Number of ips:          96442
 #
 # Source:                 https://github.com/borestad/blocklist-abuseipdb
 # Stats:                  https://github.com/borestad/blocklist-abuseipdb/tree/main/stats
@@ -370,6 +370,7 @@
 # KR  AS9318    SK Broadband Co Ltd
 # FR  AS3215    Orange S.A.
 # FR  AS3215    Orange S.A.
+# GB  AS2856    British Telecommunications PLC
 # GB  AS2856    British Telecommunications PLC
 # GB  AS2856    British Telecommunications PLC
 # GB  AS2856    British Telecommunications PLC
@@ -934,6 +935,7 @@
 # RU  AS50542   JSC "ER-Telecom Holding"
 # RU  AS50543   JSC "ER-Telecom Holding"
 # RU  AS216185  Biletik-Onlain LTD
+# RU  AS216185  Biletik-Onlain LTD
 # IT  AS30848   UNIDATA S.p.A.
 # DE  AS24940   Hetzner Online GmbH
 # DE  AS3209    Vodafone GmbH
@@ -1280,6 +1282,7 @@
 # GB  AS25369   Hydra Communications Ltd
 # GB  AS25369   Hydra Communications Ltd
 # GB  AS25369   Hydra Communications Ltd
+# GB  AS25369   Hydra Communications Ltd
 # RU  AS8580    MTS PJSC
 # RU  AS42610   PJSC Rostelecom
 # DE  AS12586   GHOSTnet GmbH
@@ -1461,6 +1464,9 @@
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
+# CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
+# CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
+# GB  AS45102   Alibaba (US) Technology Co., Ltd.
 # GB  AS45102   Alibaba (US) Technology Co., Ltd.
 # GB  AS45102   Alibaba (US) Technology Co., Ltd.
 # GB  AS45102   Alibaba (US) Technology Co., Ltd.
@@ -2195,6 +2201,7 @@
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
+# HK  AS45102   Alibaba (US) Technology Co., Ltd.
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
@@ -2245,6 +2252,7 @@
 # CO  AS3356    Level 3 Parent, LLC
 # CO  AS3356    Level 3 Parent, LLC
 # US  -         -
+# BE  AS8075    Microsoft Corporation
 # US  -         -
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
@@ -2260,6 +2268,7 @@
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
+# US  AS7018    AT&T Enterprises, LLC
 # US  AS7018    AT&T Enterprises, LLC
 # US  AS7018    AT&T Enterprises, LLC
 # US  AS7018    AT&T Enterprises, LLC
@@ -2291,6 +2300,7 @@
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
+# US  AS8075    Microsoft Corporation
 # GB  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
@@ -2312,6 +2322,8 @@
 # IN  AS16509   Amazon.com, Inc.
 # IN  AS16509   Amazon.com, Inc.
 # IN  AS16509   Amazon.com, Inc.
+# DE  -         -
+# DE  -         -
 # DE  -         -
 # DE  -         -
 # DE  -         -
@@ -2709,6 +2721,7 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
+# BD  AS136246  Tomattos Technologies Ltd.
 # HK  AS9269    Hong Kong Broadband Network Ltd.
 # IN  AS55824   NKN Core Network
 # IN  AS55824   NKN Core Network
@@ -3031,6 +3044,7 @@
 # VN  AS45899   VNPT Corp
 # VN  AS45899   VNPT Corp
 # VN  AS45899   VNPT Corp
+# VN  AS45899   VNPT Corp
 # VN  AS135905  VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
 # VN  AS135905  VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
 # VN  AS135905  VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
@@ -3056,6 +3070,9 @@
 # VN  AS45899   VNPT Corp
 # VN  AS45899   VNPT Corp
 # VN  AS45899   VNPT Corp
+# VN  AS45899   VNPT Corp
+# VN  AS45899   VNPT Corp
+# CA  AS16509   Amazon.com, Inc.
 # CA  AS16509   Amazon.com, Inc.
 # CA  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
@@ -3078,6 +3095,7 @@
 # CA  AS16276   OVH SAS
 # CA  AS16276   OVH SAS
 # CA  AS16276   OVH SAS
+# SG  AS16276   OVH SAS
 # SG  AS16276   OVH SAS
 # SG  AS16276   OVH SAS
 # SG  AS16276   OVH SAS
@@ -3641,6 +3659,7 @@
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
+# US  AS16509   Amazon.com, Inc.
 # DE  AS16509   Amazon.com, Inc.
 # DE  AS16509   Amazon.com, Inc.
 # IE  AS16509   Amazon.com, Inc.
@@ -3693,6 +3712,7 @@
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
+# US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
@@ -4247,6 +4267,7 @@
 # US  AS8075    Microsoft Corporation
 # IE  AS8075    Microsoft Corporation
 # IE  AS8075    Microsoft Corporation
+# US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
@@ -4999,6 +5020,7 @@
 # US  AS8075    Microsoft Corporation
 # CH  AS8075    Microsoft Corporation
 # CH  AS8075    Microsoft Corporation
+# CA  AS852     TELUS Communications Inc.
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
@@ -5019,6 +5041,8 @@
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
+# US  AS14618   Amazon.com, Inc.
+# US  AS12083   WideOpenWest Finance LLC
 # US  AS29802   HIVELOCITY, Inc.
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS20115   Charter Communications LLC
@@ -5074,6 +5098,7 @@
 # US  AS8075    Microsoft Corporation
 # SG  AS8075    Microsoft Corporation
 # SG  AS8075    Microsoft Corporation
+# SG  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
 # US  AS7203    Leaseweb USA, Inc.
 # SG  AS59253   LEASEWEB SINGAPORE PTE. LTD.
@@ -5086,6 +5111,8 @@
 # SG  AS59253   LEASEWEB SINGAPORE PTE. LTD.
 # SG  AS59253   LEASEWEB SINGAPORE PTE. LTD.
 # SG  AS59253   LEASEWEB SINGAPORE PTE. LTD.
+# US  AS29802   HIVELOCITY, Inc.
+# US  AS7018    AT&T Enterprises, LLC
 # US  AS7018    AT&T Enterprises, LLC
 # US  AS7018    AT&T Enterprises, LLC
 # US  AS7018    AT&T Enterprises, LLC
@@ -5408,6 +5435,7 @@
 # US  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
+# US  AS63949   Akamai Connected Cloud
 # US  AS20001   Charter Communications Inc
 # US  AS20001   Charter Communications Inc
 # US  AS11776   Breezeline
@@ -5683,9 +5711,11 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
+# CN  AS4134    CHINANET-BACKBONE
 # AU  AS7545    TPG Telecom Limited
 # AU  AS7545    TPG Telecom Limited
 # KR  AS23584   PUSAN CABLE TV SYSTEM CO., LTD.
+# CN  AS17816   China Unicom IP network China169 Guangdong province
 # CN  AS17816   China Unicom IP network China169 Guangdong province
 # CN  AS17816   China Unicom IP network China169 Guangdong province
 # CN  AS17816   China Unicom IP network China169 Guangdong province
@@ -5704,6 +5734,7 @@
 # VN  AS7552    Viettel Group
 # VN  AS38731   Vietel - CHT Compamy Ltd
 # VN  AS38731   Vietel - CHT Compamy Ltd
+# VN  AS7552    Viettel Group
 # VN  AS7552    Viettel Group
 # VN  AS7552    Viettel Group
 # VN  AS7552    Viettel Group
@@ -5790,6 +5821,7 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS133775  Xiamen
+# CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
@@ -5973,6 +6005,7 @@
 # IT  AS30722   Vodafone Italia S.p.A.
 # RU  AS29076   Citytelecom LLC
 # RU  AS29076   Citytelecom LLC
+# RU  AS48524   INTERRA telecommunications group, Ltd.
 # RU  AS35816   Lancom Ltd.
 # RU  AS29190   MTS PJSC
 # FR  AS5410    Bouygues Telecom SA
@@ -6177,10 +6210,13 @@
 # AE  -         -
 # AE  -         -
 # AE  -         -
+# AE  -         -
+# AE  -         -
 # NL  AS214677  Matteo Martelloni trading as DELUXHOST
 # NL  AS56971   AS56971 Cloud
 # FI  AS56971   AS56971 Cloud
 # NL  AS207994  Blockchain Creek B.V.
+# GB  AS21859   Zenlayer Inc
 # TR  AS48678   PENTECH BILISIM TEKNOLOJILERI SANAYI VE TICARET LIMITED SIRKETi
 # TR  AS48678   PENTECH BILISIM TEKNOLOJILERI SANAYI VE TICARET LIMITED SIRKETi
 # TR  AS48678   PENTECH BILISIM TEKNOLOJILERI SANAYI VE TICARET LIMITED SIRKETi
@@ -6188,6 +6224,7 @@
 # TR  AS48678   PENTECH BILISIM TEKNOLOJILERI SANAYI VE TICARET LIMITED SIRKETi
 # FI  AS56971   AS56971 Cloud
 # NL  AS215026  Alessandro Accorsi trading as Len Service SRL
+# TR  AS48678   PENTECH BILISIM TEKNOLOJILERI SANAYI VE TICARET LIMITED SIRKETi
 # TR  AS48678   PENTECH BILISIM TEKNOLOJILERI SANAYI VE TICARET LIMITED SIRKETi
 # TR  AS48678   PENTECH BILISIM TEKNOLOJILERI SANAYI VE TICARET LIMITED SIRKETi
 # NL  AS214481  Wojciech Czapkowicz
@@ -6227,6 +6264,7 @@
 # UA  AS3326    Datagroup PJSC
 # RU  AS51032   LLC POWERNET
 # UA  -         -
+# UA  AS44019   SPETSNET LLC
 # UA  AS44019   SPETSNET LLC
 # UA  AS50648   PE UAinet
 # UA  AS50648   PE UAinet
@@ -6281,6 +6319,8 @@
 # UA  AS56716   IE Didyk Dmitriy Sergeyevich
 # RU  AS51032   LLC POWERNET
 # RU  AS49583   Kom lan Ltd
+# UA  AS56851   PE Skurykhin Mukola Volodumurovuch
+# UA  AS56851   PE Skurykhin Mukola Volodumurovuch
 # UA  AS41871   LLC "Radiotechichna Laboratoriya"
 # PL  AS51290   BARTOSZ WASZAK trading as HOSTEAM S.C. TOMASZ GROSZEWSKI BARTOSZ WASZAK LUKASZ GROSZEWSKI
 # UA  AS202103  Lanet Network Ltd
@@ -7091,6 +7131,8 @@
 # AU  AS396982  Google LLC
 # AU  AS396982  Google LLC
 # AU  AS396982  Google LLC
+# AU  AS396982  Google LLC
+# US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
@@ -7560,6 +7602,7 @@
 # AU  AS396982  Google LLC
 # AU  AS396982  Google LLC
 # AU  AS396982  Google LLC
+# FI  AS396982  Google LLC
 # FI  AS396982  Google LLC
 # FI  AS396982  Google LLC
 # FI  AS396982  Google LLC
@@ -7713,6 +7756,7 @@
 # ID  AS396982  Google LLC
 # JP  AS396982  Google LLC
 # JP  AS396982  Google LLC
+# US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
@@ -8029,6 +8073,10 @@
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
+# US  AS396982  Google LLC
+# US  AS396982  Google LLC
+# US  AS396982  Google LLC
+# US  AS396982  Google LLC
 # ES  AS396982  Google LLC
 # ES  AS396982  Google LLC
 # ES  AS396982  Google LLC
@@ -8145,6 +8193,7 @@
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
+# US  AS396982  Google LLC
 # DE  AS396982  Google LLC
 # DE  AS396982  Google LLC
 # DE  AS396982  Google LLC
@@ -8203,6 +8252,7 @@
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
+# US  AS14618   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
@@ -8236,6 +8286,7 @@
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
+# US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
@@ -9572,6 +9623,7 @@
 # BE  AS15169   Google LLC
 # BE  AS15169   Google LLC
 # BE  AS15169   Google LLC
+# BE  AS15169   Google LLC
 # US  AS15169   Google LLC
 # SG  AS15169   Google LLC
 # NL  AS15169   Google LLC
@@ -9621,6 +9673,7 @@
 # TW  AS396982  Google LLC
 # TW  AS396982  Google LLC
 # TW  AS396982  Google LLC
+# US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
@@ -9927,6 +9980,7 @@
 # BD  AS137967  Digicon Telecommunication Ltd
 # VN  AS151858  INTERDIGI JOINT STOCK COMPANY
 # VN  AS151858  INTERDIGI JOINT STOCK COMPANY
+# ID  AS141642  PT Ring Media Nusantara
 # BD  AS137453  Orange Communication
 # IN  AS151157  CHATSIGNAL PVT LTD
 # VN  AS151858  INTERDIGI JOINT STOCK COMPANY
@@ -10023,6 +10077,7 @@
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
+# CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS134810  China Mobile Group JiLin communications corporation
 # CN  AS134810  China Mobile Group JiLin communications corporation
 # CN  AS134810  China Mobile Group JiLin communications corporation
@@ -10041,6 +10096,7 @@
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS56046   China Mobile communications corporation
+# CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
@@ -10215,6 +10271,7 @@
 # RU  AS202700  Individual entrepreneur Kushkhov Azret Ali Alisakhovich
 # AT  AS212238  Datacamp Limited
 # AT  AS212238  Datacamp Limited
+# AT  AS212238  Datacamp Limited
 # US  AS212238  Datacamp Limited
 # US  AS60068   Datacamp Limited
 # US  AS212238  Datacamp Limited
@@ -10289,6 +10346,7 @@
 # UA  AS13188   CONTENT DELIVERY NETWORK LTD
 # UA  AS13188   CONTENT DELIVERY NETWORK LTD
 # NL  AS60781   LeaseWeb Netherlands B.V.
+# UA  AS6849    JSC "Ukrtelecom"
 # UA  AS6849    JSC "Ukrtelecom"
 # UA  AS6849    JSC "Ukrtelecom"
 # UA  AS6849    JSC "Ukrtelecom"
@@ -10431,6 +10489,7 @@
 # DE  AS58087   Florian Kolb
 # DE  AS44486   synlinq.de
 # DE  AS58087   Florian Kolb
+# AZ  AS39232   Uninet LLC
 # IT  AS30722   Vodafone Italia S.p.A.
 # GB  AS9009    M247 Europe SRL
 # HU  AS9009    M247 Europe SRL
@@ -10579,6 +10638,7 @@
 # US  AS54936   Wyyerd Group
 # US  AS174     Cogent Communications, LLC
 # VE  AS272122  TELECOMUNICACIONES G-NETWORK, C.A.
+# VE  AS272122  TELECOMUNICACIONES G-NETWORK, C.A.
 # AR  AS174     Cogent Communications, LLC
 # AR  AS174     Cogent Communications, LLC
 # AR  AS174     Cogent Communications, LLC
@@ -10606,6 +10666,7 @@
 # PE  AS265691  WI-NET TELECOM S.A.C.
 # PE  AS265691  WI-NET TELECOM S.A.C.
 # PE  AS265691  WI-NET TELECOM S.A.C.
+# VE  AS61461   Airtek Solutions C.A.
 # VE  AS61461   Airtek Solutions C.A.
 # US  AS18978   Enzu Inc
 # VE  AS269832  MDS TELECOM C.A.
@@ -10787,6 +10848,7 @@
 # US  AS397423  Tier.Net Technologies LLC
 # US  AS397423  Tier.Net Technologies LLC
 # US  AS174     Cogent Communications, LLC
+# US  AS398991  X99
 # US  AS174     Cogent Communications, LLC
 # GB  AS60800   Netwise Hosting Ltd
 # US  AS174     Cogent Communications, LLC
@@ -10946,6 +11008,7 @@
 # ID  AS174     Cogent Communications, LLC
 # IN  AS133982  Excitel Broadband Private Limited
 # US  AS931     Hyonix
+# US  AS931     Hyonix
 # PE  AS272836  CALA SERVICIOS INTEGRALES E.I.R.L.
 # PK  AS17557   Pakistan Telecommunication Company Limited
 # PK  AS17557   Pakistan Telecommunication Company Limited
@@ -10976,6 +11039,7 @@
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
+# CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
@@ -11070,6 +11134,7 @@
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
+# HK  -         -
 # HK  -         -
 # HK  -         -
 # HK  -         -
@@ -11571,6 +11636,7 @@
 # EG  AS8452    TE-AS
 # EG  AS8452    TE-AS
 # EG  AS8452    TE-AS
+# ZA  AS327688  Screamer Telecommunications
 # TZ  AS33765   TANZANIA TELECOMMUNICATIONS CO. LTD
 # TZ  AS33765   TANZANIA TELECOMMUNICATIONS CO. LTD
 # TZ  AS33765   TANZANIA TELECOMMUNICATIONS CO. LTD
@@ -11711,6 +11777,8 @@
 # GH  AS35091   Teledata, Ghana
 # GH  AS35091   Teledata, Ghana
 # GH  AS35091   Teledata, Ghana
+# GH  AS35091   Teledata, Ghana
+# GH  AS35091   Teledata, Ghana
 # KE  AS37061   Safaricom Limited
 # KE  AS37061   Safaricom Limited
 # KE  AS37061   Safaricom Limited
@@ -11744,6 +11812,7 @@
 # ZA  AS327693  Echotel Pty Ltd
 # EG  AS36992   ETISALAT MISR
 # ZA  AS37153   Xneelo (Pty) Ltd
+# KE  AS37061   Safaricom Limited
 # KE  AS37061   Safaricom Limited
 # GH  AS29614   Ghana Telecommunications Company Limited
 # CM  AS36905   Creolink Communications
@@ -11807,6 +11876,7 @@
 # BW  AS37678   BOTSWANA FIBRE NETWORKS (Proprietary) Limited
 # MW  AS37187   Inq. Digital Limited
 # ZM  AS33763   Paratus Telecommunications Limited
+# AO  AS33763   Paratus Telecommunications Limited
 # SN  AS37196   Sudatel Senegal
 # SN  AS37196   Sudatel Senegal
 # NG  AS30998   Netcom Africa Limited
@@ -12374,6 +12444,7 @@
 # SG  AS132203  Tencent Building, Kejizhongyi Avenue
 # SG  AS132203  Tencent Building, Kejizhongyi Avenue
 # SG  AS132203  Tencent Building, Kejizhongyi Avenue
+# SG  AS132203  Tencent Building, Kejizhongyi Avenue
 # HK  AS132203  Tencent Building, Kejizhongyi Avenue
 # HK  AS132203  Tencent Building, Kejizhongyi Avenue
 # HK  AS132203  Tencent Building, Kejizhongyi Avenue
@@ -12674,6 +12745,8 @@
 # CN  AS4816    China Telecom (Group)
 # US  AS56508   Amateur Radio Digital Communications
 # US  AS63479   HamWAN
+# US  AS14618   Amazon.com, Inc.
+# US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
@@ -14039,6 +14112,7 @@
 # TR  AS209380  Arat Telekominikasyon Tek. Bil.Hiz.San. ve Tic. Ltd.Sti
 # TR  AS209380  Arat Telekominikasyon Tek. Bil.Hiz.San. ve Tic. Ltd.Sti
 # ES  AS200845  AVATEL TELECOM, SA
+# RU  AS208803  ACN LLC
 # ES  AS210415  LOBOS NETWORKING LTD
 # BR  AS267563  Ei Telecom LTDA
 # BR  AS271618  Virtual Revolution Fibra Telecomunicações LTDA
@@ -14242,6 +14316,7 @@
 # US  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
+# US  AS63949   Akamai Connected Cloud
 # IN  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
@@ -14354,6 +14429,63 @@
 # RU  AS48995   IE Gilaskhanov Said Visirpashaevich
 # CH  AS199058  SERVA ONE LTD
 # FR  AS51167   Contabo GmbH
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
+# ES  -         -
 # ES  -         -
 # ES  -         -
 # ES  -         -
@@ -15812,6 +15944,7 @@
 # DE  AS203446  SMARTNET LIMITED
 # US  AS212238  Datacamp Limited
 # US  AS212238  Datacamp Limited
+# US  AS212238  Datacamp Limited
 # PL  AS212238  Datacamp Limited
 # PL  AS212238  Datacamp Limited
 # PL  AS212238  Datacamp Limited
@@ -16549,6 +16682,7 @@
 # FR  AS209854  Cyberzone S.A.
 # FR  AS209854  Cyberzone S.A.
 # FR  AS209854  Cyberzone S.A.
+# FR  AS209854  Cyberzone S.A.
 # US  -         -
 # US  -         -
 # US  -         -
@@ -16559,6 +16693,7 @@
 # UA  AS35487   Misaka Network, Inc.
 # UA  AS35487   Misaka Network, Inc.
 # AU  AS36007   Kamatera, Inc.
+# UA  AS3255    UARNet-Eksintech
 # US  AS210558  1337 Services GmbH
 # GE  AS216463  GREENTV LLC
 # GE  AS216463  GREENTV LLC
@@ -17306,6 +17441,7 @@
 # AR  AS264732  NETLATIN S.R.L.
 # AR  AS264732  NETLATIN S.R.L.
 # AR  AS264732  NETLATIN S.R.L.
+# AR  AS264732  NETLATIN S.R.L.
 # BR  AS268985  VEM PRA UNO PROVEDOR DE INTERNET LTDA
 # MX  AS270158  Wantelco SAS de CV
 # AR  AS52468   UFINET PANAMA S.A.
@@ -17406,6 +17542,7 @@
 # AR  AS263793  TECNET ARGENTINA S.A.
 # AR  AS263793  TECNET ARGENTINA S.A.
 # AR  AS263793  TECNET ARGENTINA S.A.
+# VE  AS269946  BOOM SOLUTIONS C.A.
 # BR  AS269604  JNETCOM TELECOM
 # MX  AS265614  META NETWORKS SA DE CV
 # VE  AS269891  TELECOM.CORPORATIVAS TELECORP,C.A
@@ -17560,6 +17697,7 @@
 # CL  AS265858  NETDELSUR TELECOMUNICACIONES SPA
 # BO  AS265880  CORPORACION VISTA COBIJA S.R.L.
 # BR  AS266996  LINK NET
+# BR  AS266966  NAVEX TELECOM
 # BR  AS266966  NAVEX TELECOM
 # AR  AS265866  CORTEZ RAUL OMAR (ZETRO INTERNET)
 # AR  AS266740  BENICIA GOMEZ
@@ -17857,6 +17995,7 @@
 # RU  AS34533   JSC "ER-Telecom Holding"
 # RU  AS34533   JSC "ER-Telecom Holding"
 # TR  AS34296   Millenicom Telekomunikasyon Hizmetleri Anonim Sirketi
+# ES  AS15704   XTRA TELECOM S.A.
 # ES  AS15704   XTRA TELECOM S.A.
 # ES  AS15704   XTRA TELECOM S.A.
 # RU  AS56340   Grand Ltd
@@ -18220,6 +18359,7 @@
 # UA  AS25229   Limited Liability Company "KYIVSKI TELEKOMUNIKATSIYNI MEREZHI"
 # UA  AS25229   Limited Liability Company "KYIVSKI TELEKOMUNIKATSIYNI MEREZHI"
 # UA  AS25229   Limited Liability Company "KYIVSKI TELEKOMUNIKATSIYNI MEREZHI"
+# RU  AS47235   Don Apex LLC
 # NL  AS211443  SINO WORLDWIDE TRADING LIMITED
 # NL  AS211443  SINO WORLDWIDE TRADING LIMITED
 # NL  AS214967  Optibounce, LLC
@@ -18310,6 +18450,7 @@
 # RU  AS12714   PJSC MegaFon
 # RU  AS12714   PJSC MegaFon
 # RU  AS12714   PJSC MegaFon
+# RU  AS12714   PJSC MegaFon
 # RU  AS8334    LLC SETEL
 # RU  AS8334    LLC SETEL
 # GR  AS25472   Nova Telecommunications & Media Single Member S.A
@@ -18327,6 +18468,7 @@
 # TR  AS47524   Turksat Uydu Haberlesme ve Kablo TV Isletme A.S.
 # TR  AS47524   Turksat Uydu Haberlesme ve Kablo TV Isletme A.S.
 # CY  AS6866    Cyprus Telecommunications Authority
+# UA  AS6849    JSC "Ukrtelecom"
 # UA  AS6849    JSC "Ukrtelecom"
 # UA  AS6849    JSC "Ukrtelecom"
 # UA  AS6849    JSC "Ukrtelecom"
@@ -18950,11 +19092,14 @@
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
+# SG  AS45102   Alibaba (US) Technology Co., Ltd.
 # HK  AS45102   Alibaba (US) Technology Co., Ltd.
 # HK  AS45102   Alibaba (US) Technology Co., Ltd.
 # HK  AS45102   Alibaba (US) Technology Co., Ltd.
 # HK  AS45102   Alibaba (US) Technology Co., Ltd.
 # HK  AS45102   Alibaba (US) Technology Co., Ltd.
+# HK  AS45102   Alibaba (US) Technology Co., Ltd.
+# HK  AS45102   Alibaba (US) Technology Co., Ltd.
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
@@ -19480,6 +19625,7 @@
 # US  AS45102   Alibaba (US) Technology Co., Ltd.
 # US  AS45102   Alibaba (US) Technology Co., Ltd.
 # US  AS45102   Alibaba (US) Technology Co., Ltd.
+# US  AS45102   Alibaba (US) Technology Co., Ltd.
 # JP  AS45102   Alibaba (US) Technology Co., Ltd.
 # JP  AS45102   Alibaba (US) Technology Co., Ltd.
 # JP  AS45102   Alibaba (US) Technology Co., Ltd.
@@ -19771,6 +19917,8 @@
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
+# CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
+# SG  AS16509   Amazon.com, Inc.
 # SG  AS16509   Amazon.com, Inc.
 # SG  AS16509   Amazon.com, Inc.
 # SG  AS16509   Amazon.com, Inc.
@@ -19899,6 +20047,9 @@
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
 # SG  AS45102   Alibaba (US) Technology Co., Ltd.
+# SG  AS45102   Alibaba (US) Technology Co., Ltd.
+# SG  AS45102   Alibaba (US) Technology Co., Ltd.
+# HK  AS45102   Alibaba (US) Technology Co., Ltd.
 # HK  AS45102   Alibaba (US) Technology Co., Ltd.
 # HK  AS45102   Alibaba (US) Technology Co., Ltd.
 # HK  AS45102   Alibaba (US) Technology Co., Ltd.
@@ -20478,6 +20629,10 @@
 # MY  AS45102   Alibaba (US) Technology Co., Ltd.
 # MY  AS45102   Alibaba (US) Technology Co., Ltd.
 # MY  AS45102   Alibaba (US) Technology Co., Ltd.
+# US  AS45102   Alibaba (US) Technology Co., Ltd.
+# US  AS45102   Alibaba (US) Technology Co., Ltd.
+# US  AS45102   Alibaba (US) Technology Co., Ltd.
+# US  AS45102   Alibaba (US) Technology Co., Ltd.
 # US  AS45102   Alibaba (US) Technology Co., Ltd.
 # US  AS45102   Alibaba (US) Technology Co., Ltd.
 # US  AS45102   Alibaba (US) Technology Co., Ltd.
@@ -21730,6 +21885,7 @@
 # MY  AS4818    DiGi Telecommunications Sdn. Bhd.
 # MY  AS4818    DiGi Telecommunications Sdn. Bhd.
 # KR  AS7562    HCN Dongjak
+# KR  AS7623    Gyeongbuk Cable TV
 # KR  AS9319    HCN CHUNGBUK CABLE TV SYSTEMS
 # KR  AS9319    HCN CHUNGBUK CABLE TV SYSTEMS
 # KR  AS9319    HCN CHUNGBUK CABLE TV SYSTEMS
@@ -22026,6 +22182,7 @@
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
+# US  AS7922    Comcast Cable Communications, LLC
 # IL  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
@@ -22042,6 +22199,7 @@
 # SE  AS8075    Microsoft Corporation
 # SE  AS8075    Microsoft Corporation
 # SE  AS8075    Microsoft Corporation
+# NL  AS12876   SCALEWAY S.A.S.
 # NL  AS12876   SCALEWAY S.A.S.
 # NL  AS12876   SCALEWAY S.A.S.
 # NL  AS12876   SCALEWAY S.A.S.
@@ -22109,6 +22267,7 @@
 # PL  AS16276   OVH SAS
 # DE  AS16276   OVH SAS
 # DE  AS16276   OVH SAS
+# GB  AS16276   OVH SAS
 # FR  AS16276   OVH SAS
 # FR  AS16276   OVH SAS
 # FR  AS16276   OVH SAS
@@ -22176,6 +22335,7 @@
 # SG  AS16276   OVH SAS
 # SG  AS16276   OVH SAS
 # SG  AS16276   OVH SAS
+# SG  AS16276   OVH SAS
 # US  AS16276   OVH SAS
 # US  AS16276   OVH SAS
 # US  AS16276   OVH SAS
@@ -22197,6 +22357,7 @@
 # NL  AS8075    Microsoft Corporation
 # NL  AS8075    Microsoft Corporation
 # GB  AS5607    Sky UK Limited
+# CH  AS15796   Salt Mobile SA
 # NL  AS12876   SCALEWAY S.A.S.
 # NL  AS12876   SCALEWAY S.A.S.
 # NL  AS12876   SCALEWAY S.A.S.
@@ -22380,6 +22541,7 @@
 # US  AS26077   Nextlink Broadband
 # HK  AS45753   Netsec Limited
 # IN  AS8075    Microsoft Corporation
+# KR  AS8075    Microsoft Corporation
 # IE  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
@@ -22433,6 +22595,7 @@
 # SG  AS8075    Microsoft Corporation
 # SG  AS8075    Microsoft Corporation
 # AU  AS8075    Microsoft Corporation
+# US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
 # US  AS8075    Microsoft Corporation
@@ -22702,6 +22865,7 @@
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
+# US  AS14618   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
@@ -22810,6 +22974,7 @@
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
 # JP  AS16509   Amazon.com, Inc.
+# JP  AS16509   Amazon.com, Inc.
 # SG  AS16509   Amazon.com, Inc.
 # AU  AS16509   Amazon.com, Inc.
 # SG  AS16509   Amazon.com, Inc.
@@ -22821,6 +22986,7 @@
 # PL  AS16276   OVH SAS
 # PL  AS16276   OVH SAS
 # PL  AS16276   OVH SAS
+# DE  AS16276   OVH SAS
 # DE  AS16276   OVH SAS
 # DE  AS16276   OVH SAS
 # DE  AS16276   OVH SAS
@@ -23055,6 +23221,7 @@
 # KR  AS9318    SK Broadband Co Ltd
 # KR  AS9318    SK Broadband Co Ltd
 # KR  AS9318    SK Broadband Co Ltd
+# CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
@@ -23443,6 +23610,8 @@
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
+# CN  AS4837    CHINA UNICOM China169 Backbone
+# CN  AS4837    CHINA UNICOM China169 Backbone
 # JP  AS4713    NTT DOCOMO BUSINESS,Inc.
 # JP  AS4713    NTT DOCOMO BUSINESS,Inc.
 # JP  AS4713    NTT DOCOMO BUSINESS,Inc.
@@ -23661,7 +23830,9 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4134    CHINANET-BACKBONE
+# CN  AS4134    CHINANET-BACKBONE
 # CN  AS151185  China Telecom
+# CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
@@ -25007,6 +25178,7 @@
 # IN  AS14061   DigitalOcean, LLC
 # IN  AS14061   DigitalOcean, LLC
 # IN  AS14061   DigitalOcean, LLC
+# IN  AS14061   DigitalOcean, LLC
 # CA  AS917     Misaka Network, Inc.
 # NL  AS26277   ServerPoint.com
 # SG  AS26277   ServerPoint.com
@@ -25018,6 +25190,8 @@
 # IN  AS20473   The Constant Company, LLC
 # IN  AS20473   The Constant Company, LLC
 # ES  AS20473   The Constant Company, LLC
+# IQ  AS203214  Hulum Almustakbal Company for Communication Engineering and Services Ltd
+# IQ  AS203214  Hulum Almustakbal Company for Communication Engineering and Services Ltd
 # IQ  AS203214  Hulum Almustakbal Company for Communication Engineering and Services Ltd
 # IQ  AS203214  Hulum Almustakbal Company for Communication Engineering and Services Ltd
 # IQ  AS203214  Hulum Almustakbal Company for Communication Engineering and Services Ltd
@@ -25408,6 +25582,7 @@
 # HK  AS4760    HKT Limited
 # US  AS36454   WHG Hosting Services Ltd
 # US  AS25653   FortressITX
+# JM  AS30689   FLOW
 # US  AS11426   Charter Communications Inc
 # AU  AS38719   Dreamscape Networks Limited
 # AU  AS38719   Dreamscape Networks Limited
@@ -26364,6 +26539,7 @@
 # US  -         -
 # US  -         -
 # US  -         -
+# US  AS7018    AT&T Enterprises, LLC
 # US  AS64249   Charles River Operation
 # US  AS7393    CYBERCON, INC.
 # US  -         -
@@ -26545,6 +26721,7 @@
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
+# US  AS7922    Comcast Cable Communications, LLC
 # CA  AS7992    Cogeco Connexion Inc.
 # US  AS46562   Performive LLC
 # US  AS26347   New Dream Network, LLC
@@ -26630,6 +26807,7 @@
 # US  AS27229   Webhosting.Net, Inc.
 # US  AS36352   HostPapa
 # US  AS19318   Interserver, Inc
+# US  AS8560    IONOS SE
 # AU  AS20473   The Constant Company, LLC
 # AU  AS20473   The Constant Company, LLC
 # US  AS55081   24 SHELLS
@@ -26714,6 +26892,7 @@
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
+# US  AS7922    Comcast Cable Communications, LLC
 # US  AS17139   Corporate Colocation Inc.
 # US  -         -
 # US  -         -
@@ -26735,6 +26914,7 @@
 # US  AS22773   Cox Communications Inc.
 # US  AS22773   Cox Communications Inc.
 # US  AS22773   Cox Communications Inc.
+# US  AS22773   Cox Communications Inc.
 # US  AS20115   Charter Communications LLC
 # US  AS7018    AT&T Enterprises, LLC
 # US  AS701     Verizon Business
@@ -26742,6 +26922,8 @@
 # CA  AS6327    Shaw Communications
 # CA  AS6327    Shaw Communications
 # CA  AS6327    Shaw Communications
+# CA  AS6327    Shaw Communications
+# US  AS701     Verizon Business
 # US  AS3257    GTT Communications Inc.
 # US  AS18501   CyberCloud Professionals LLC
 # SG  AS26496   GoDaddy.com, LLC
@@ -27199,6 +27381,7 @@
 # RO  AS399629  BL Networks
 # US  AS11042   NETWORK TRANSIT HOLDINGS LLC
 # US  AS11427   Charter Communications Inc
+# CO  AS23520   Columbus Networks USA, Inc.
 # US  AS23520   Columbus Networks USA, Inc.
 # US  AS23520   Columbus Networks USA, Inc.
 # JM  AS30689   FLOW
@@ -27206,6 +27389,7 @@
 # JM  AS30689   FLOW
 # US  AS13760   Uniti Fiber Holdings Inc.
 # US  AS22552   eSited Solutions
+# US  AS11492   CABLE ONE, INC.
 # US  AS6128    Cablevision Systems Corp.
 # US  AS6128    Cablevision Systems Corp.
 # US  AS6128    Cablevision Systems Corp.
@@ -27266,6 +27450,7 @@
 # US  AS46844   Sharktech
 # US  AS46844   Sharktech
 # US  AS3737    PenTeleData Inc.
+# US  AS3737    PenTeleData Inc.
 # PR  AS14638   Liberty Communications of Puerto Rico LLC
 # CA  AS577     Bell Canada
 # CA  AS577     Bell Canada
@@ -27297,6 +27482,8 @@
 # US  AS11427   Charter Communications Inc
 # US  AS11427   Charter Communications Inc
 # US  AS11427   Charter Communications Inc
+# US  AS33363   Charter Communications, Inc
+# US  AS7018    AT&T Enterprises, LLC
 # US  AS7018    AT&T Enterprises, LLC
 # ID  AS8075    Microsoft Corporation
 # ID  AS8075    Microsoft Corporation
@@ -27899,6 +28086,7 @@
 # PR  AS10396   DATACOM CARIBE, INC.
 # NL  AS210976  Timeweb, LLP
 # US  AS30600   Metronet
+# LT  AS47583   Hostinger International Limited
 # US  AS47583   Hostinger International Limited
 # US  AS47583   Hostinger International Limited
 # BR  AS47583   Hostinger International Limited
@@ -28595,6 +28783,9 @@
 # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+# US  AS7922    Comcast Cable Communications, LLC
+# US  AS7922    Comcast Cable Communications, LLC
+# US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
@@ -29555,6 +29746,7 @@
 # US  AS7018    AT&T Enterprises, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
+# US  AS7922    Comcast Cable Communications, LLC
 # US  AS20001   Charter Communications Inc
 # US  AS11427   Charter Communications Inc
 # US  AS20001   Charter Communications Inc
@@ -29634,6 +29826,7 @@
 # US  AS10796   Charter Communications Inc
 # US  AS11426   Charter Communications Inc
 # US  AS10796   Charter Communications Inc
+# US  AS10796   Charter Communications Inc
 # CA  AS577     Bell Canada
 # CA  AS577     Bell Canada
 # CA  AS577     Bell Canada
@@ -29647,6 +29840,7 @@
 # US  AS20001   Charter Communications Inc
 # US  AS20001   Charter Communications Inc
 # US  AS20001   Charter Communications Inc
+# US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
@@ -29722,6 +29916,7 @@
 # NL  AS3257    GTT Communications Inc.
 # NL  AS3257    GTT Communications Inc.
 # NL  AS3257    GTT Communications Inc.
+# GB  AS3257    GTT Communications Inc.
 # GB  AS3257    GTT Communications Inc.
 # GB  AS3257    GTT Communications Inc.
 # GB  AS3257    GTT Communications Inc.
@@ -30182,6 +30377,7 @@
 # FR  AS51167   Contabo GmbH
 # FR  AS51167   Contabo GmbH
 # IT  AS20746   Telecom Italia S.p.A.
+# BA  AS42560   Telemach BH d.o.o. Sarajevo
 # NL  AS215590  DpkgSoft International Limited
 # NL  AS215590  DpkgSoft International Limited
 # NL  AS205089  Alfahost LLC
@@ -30378,8 +30574,10 @@
 # IR  AS58224   Iran Telecommunication Company PJS
 # IR  AS42337   Respina Networks & Beyond PJSC
 # NL  AS216071  SERVERS TECH FZCO
+# NL  AS216071  SERVERS TECH FZCO
 # DE  AS3209    Vodafone GmbH
 # CZ  AS16019   Vodafone Czech Republic a.s.
+# DE  AS24940   Hetzner Online GmbH
 # DE  AS24940   Hetzner Online GmbH
 # DE  AS24940   Hetzner Online GmbH
 # DE  AS24940   Hetzner Online GmbH
@@ -30494,6 +30692,7 @@
 # PL  AS203828  DSS OPERATOR SPOLKA AKCYJNA
 # DE  AS28753   Leaseweb Deutschland GmbH
 # DE  AS28753   Leaseweb Deutschland GmbH
+# TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
@@ -30770,8 +30969,11 @@
 # FR  AS3215    Orange S.A.
 # FR  AS3215    Orange S.A.
 # FR  AS3215    Orange S.A.
+# FR  AS3215    Orange S.A.
 # ES  AS3352    TELEFONICA DE ESPANA S.A.U.
 # ES  AS3352    TELEFONICA DE ESPANA S.A.U.
+# GB  AS13285   TalkTalk Communications Limited
+# GB  AS13285   TalkTalk Communications Limited
 # GB  AS13285   TalkTalk Communications Limited
 # GB  AS13285   TalkTalk Communications Limited
 # GB  AS13285   TalkTalk Communications Limited
@@ -30932,6 +31134,7 @@
 # RO  AS47890   UNMANAGED LTD
 # RO  AS47890   UNMANAGED LTD
 # RO  AS47890   UNMANAGED LTD
+# RO  AS47890   UNMANAGED LTD
 # RO  AS204428  SS-Net
 # RO  AS204428  SS-Net
 # RO  AS204428  SS-Net
@@ -31009,6 +31212,7 @@
 # RU  AS12389   PJSC Rostelecom
 # GB  AS51561   ICUK Computing Services Limited
 # RO  AS16120   Universitatea de Medicina si Farmacie "Victor Babes" Timisoara
+# RO  -         -
 # HU  AS21334   One Hungary Ltd.
 # ES  AS12479   Orange Espagne SA
 # NL  AS33915   Vodafone Libertel B.V.
@@ -31033,6 +31237,7 @@
 # FI  AS1759    Telia Finland Oyj
 # FI  AS1759    Telia Finland Oyj
 # FI  AS1759    Telia Finland Oyj
+# IN  AS31898   Oracle Corporation
 # IN  AS31898   Oracle Corporation
 # AE  AS15802   Emirates Integrated Telecommunications Company PJSC
 # AE  AS15802   Emirates Integrated Telecommunications Company PJSC
@@ -31638,7 +31843,9 @@
 # FR  AS12322   Free SAS
 # FR  AS12322   Free SAS
 # FR  AS12322   Free SAS
+# FR  AS12322   Free SAS
 # GB  -         -
+# GB  AS31898   Oracle Corporation
 # NL  AS33915   Vodafone Libertel B.V.
 # NL  AS33915   Vodafone Libertel B.V.
 # IT  AS8612    Tiscali Italia S.P.A.
@@ -31759,6 +31966,7 @@
 # KZ  AS9198    JSC Kazakhtelecom
 # KZ  AS9198    JSC Kazakhtelecom
 # RU  AS8359    MTS PJSC
+# RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
@@ -33482,6 +33690,7 @@
 # ES  AS50926   AXARNET COMUNICACIONES, S.L.
 # FR  AS51167   Contabo GmbH
 # FR  AS51167   Contabo GmbH
+# JP  AS141995  Contabo Asia Private Limited
 # FR  AS51167   Contabo GmbH
 # FR  AS51167   Contabo GmbH
 # FR  AS51167   Contabo GmbH
@@ -33545,6 +33754,7 @@
 # IT  AS12874   Fastweb SpA
 # SE  AS8473    Bahnhof AB
 # SE  AS8473    Bahnhof AB
+# RU  AS31133   PJSC MegaFon
 # RU  AS31205   PJSC MegaFon
 # RU  AS31205   PJSC MegaFon
 # KZ  AS21299   Kar-Tel LLC
@@ -33573,6 +33783,7 @@
 # ES  AS15704   XTRA TELECOM S.A.
 # ES  AS15704   XTRA TELECOM S.A.
 # HU  AS24822   OPC Networks Kft.
+# DE  AS63949   Akamai Connected Cloud
 # DE  AS63949   Akamai Connected Cloud
 # GB  AS34270   Internet Connections Ltd
 # DE  AS12586   GHOSTnet GmbH
@@ -33603,9 +33814,12 @@
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
+# TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
+# RU  AS34533   JSC "ER-Telecom Holding"
 # RU  AS34533   JSC "ER-Telecom Holding"
 # RU  AS34550   INTERCON AS
 # RU  AS12389   PJSC Rostelecom
+# GE  AS20771   Caucasus Online Ltd.
 # GE  AS20771   Caucasus Online Ltd.
 # GE  AS20771   Caucasus Online Ltd.
 # RU  AS42087   MTS PJSC
@@ -33622,6 +33836,7 @@
 # RO  AS199513  Universitatea de Vest din Timisoara
 # RO  AS41461   FIRST BANK S.A.
 # GB  AS9009    M247 Europe SRL
+# RO  -         -
 # RO  -         -
 # RO  AS41496   TV SAT 2002 SRL
 # BG  AS13124   A1 Bulgaria EAD
@@ -34916,6 +35131,7 @@
 # GB  -         -
 # GB  -         -
 # GB  -         -
+# GB  -         -
 # SG  AS212238  Datacamp Limited
 # SG  AS212238  Datacamp Limited
 # IE  AS5466    Eircom Limited
@@ -35404,6 +35620,8 @@
 # SE  AS29518   Bredband2 AB
 # RU  AS47118   MAN net Ltd.
 # RU  AS42239   Ltd. "Cypher"
+# UA  AS42239   Ltd. "Cypher"
+# RU  AS42239   Ltd. "Cypher"
 # RU  AS42239   Ltd. "Cypher"
 # UA  AS49125   Uteam LTD
 # UA  AS49125   Uteam LTD
@@ -35421,6 +35639,7 @@
 # NL  AS41608   NextGenWebs, S.L.
 # NL  AS41608   NextGenWebs, S.L.
 # NL  AS41608   NextGenWebs, S.L.
+# FR  AS12322   Free SAS
 # FR  AS12322   Free SAS
 # FR  AS12322   Free SAS
 # FR  AS12322   Free SAS
@@ -35499,6 +35718,7 @@
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS47331   TTNet A.S.
+# TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
@@ -35637,6 +35857,7 @@
 # IE  AS51173   Premier Data Networks LTD
 # IE  AS51173   Premier Data Networks LTD
 # IE  AS51173   Premier Data Networks LTD
+# IE  AS51173   Premier Data Networks LTD
 # RU  AS42668   Nevalink, LLC
 # KZ  AS41124   BTcom Infocommunications Ltd.
 # DE  AS12843   TelemaxX Telekommunikation GmbH
@@ -35661,6 +35882,7 @@
 # BR  AS209854  Cyberzone S.A.
 # GB  AS209854  Cyberzone S.A.
 # GB  AS209854  Cyberzone S.A.
+# US  AS209854  Cyberzone S.A.
 # US  AS209854  Cyberzone S.A.
 # US  AS209854  Cyberzone S.A.
 # US  AS209854  Cyberzone S.A.
@@ -35776,6 +35998,7 @@
 # PL  AS21021   Multimedia Polska Sp. z o.o.
 # PL  AS21021   Multimedia Polska Sp. z o.o.
 # GE  AS209046  Georgianairlink LLC
+# GE  AS209046  Georgianairlink LLC
 # RU  AS28840   PJSC "TATTELECOM"
 # UZ  AS43647   SERVERCORE CIS LLC
 # SE  AS29518   Bredband2 AB
@@ -35832,6 +36055,7 @@
 # TR  AS51559   Netinternet Bilisim Teknolojileri AS
 # BG  AS13124   A1 Bulgaria EAD
 # RU  AS41535   LLC "ASTRA CLOUD"
+# FR  AS3215    Orange S.A.
 # FR  AS3215    Orange S.A.
 # FR  AS3215    Orange S.A.
 # FR  AS3215    Orange S.A.
@@ -36662,6 +36886,7 @@
 # UA  AS49168   ISP Brok-X
 # RU  AS52008   NesterTelecom LLC
 # UA  AS56812   CHP Zarko Alexandr Ivanovich
+# UA  AS56812   CHP Zarko Alexandr Ivanovich
 # UA  AS197454  Oleg Volodymyrovych Sopachov
 # PL  AS201814  MEVSPACE sp. z o.o.
 # UA  AS208241  "RADIO-LINK PLUS" LLC
@@ -36963,6 +37188,7 @@
 # PL  AS198263  K2 Media Janusz Kaczmarczyk
 # UA  AS198253  Kukushkin Anatoly Valerievich
 # GB  -         -
+# RU  AS198338  NEAPOL GROUP LLC
 # PL  AS35318   Inter Com Slawomir Lebek
 # RU  AS49848   Firm Svyaz Ltd
 # UA  AS196863  "HATANET" Ltd
@@ -37090,6 +37316,7 @@
 # PL  AS60831   Arkadia Spolka Cywilna Krysztof Rozmus Barbara Rozmus
 # PL  AS60831   Arkadia Spolka Cywilna Krysztof Rozmus Barbara Rozmus
 # PL  AS60831   Arkadia Spolka Cywilna Krysztof Rozmus Barbara Rozmus
+# PL  AS51101   Marceli Kaczo trading as Rewolucja-NET
 # UA  -         -
 # GB  AS201579  HOSTGNOME LTD
 # GB  AS201579  HOSTGNOME LTD
@@ -37204,6 +37431,7 @@
 # PL  AS198133  AIRNET MARIUSZ KAJDAS, TOMASZ PYREK sp.j.
 # UA  AS49389   Privately owned enterprise Alexsandrov Yuriy Viktorovich
 # UA  AS49389   Privately owned enterprise Alexsandrov Yuriy Viktorovich
+# UA  AS49389   Privately owned enterprise Alexsandrov Yuriy Viktorovich
 # RU  AS6789    CRELCOM LLC
 # RU  AS57583   IP Shefer Vitaliy Vyacheslavovich
 # UA  AS207558  Sergey Kus
@@ -37248,6 +37476,7 @@
 # GB  AS13285   TalkTalk Communications Limited
 # GB  AS13285   TalkTalk Communications Limited
 # SE  AS8434    Telenor Sverige AB
+# IE  AS2110    Enet Communications LIMITED
 # GB  AS206067  Hutchison 3G UK Limited
 # IR  AS213644  Iranian Server Processing Limited Liability Company
 # TR  AS34984   Superonline Iletisim Hizmetleri A.S.
@@ -37379,6 +37608,7 @@
 # RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
+# RU  AS12389   PJSC Rostelecom
 # RE  AS3215    Orange S.A.
 # RE  AS3215    Orange S.A.
 # RE  AS3215    Orange S.A.
@@ -37404,6 +37634,7 @@
 # FR  AS21499   Host Europe GmbH
 # FR  AS21499   Host Europe GmbH
 # FR  AS21499   Host Europe GmbH
+# DE  AS16202   Tele Columbus AG
 # GB  AS31655   Gamma Telecom Holdings Ltd
 # DE  AS3209    Vodafone GmbH
 # DE  AS3209    Vodafone GmbH
@@ -37434,6 +37665,8 @@
 # FR  AS15557   Societe Francaise Du Radiotelephone - SFR SA
 # FR  AS15557   Societe Francaise Du Radiotelephone - SFR SA
 # FR  AS15557   Societe Francaise Du Radiotelephone - SFR SA
+# IT  AS12874   Fastweb SpA
+# IT  AS12874   Fastweb SpA
 # IT  AS12874   Fastweb SpA
 # IT  AS12874   Fastweb SpA
 # IT  AS12874   Fastweb SpA
@@ -37776,6 +38009,7 @@
 # NL  AS202425  IP Volume inc
 # NL  AS202425  IP Volume inc
 # SK  AS43451   Slovanet a.s.
+# MQ  AS20776   Outremer Telecom SAS
 # MQ  AS20776   Outremer Telecom SAS
 # MQ  AS20776   Outremer Telecom SAS
 # PL  AS29314   VECTRA S.A.
@@ -38487,6 +38721,7 @@
 # UZ  AS43060   IPLUS LLC
 # UZ  AS43060   IPLUS LLC
 # UZ  AS43060   IPLUS LLC
+# UA  AS41631   Comfo LTD
 # RU  AS49531   NetCom-R LLC
 # RU  AS49531   NetCom-R LLC
 # RU  AS49531   NetCom-R LLC
@@ -38595,11 +38830,14 @@
 # DE  AS12586   GHOSTnet GmbH
 # DE  AS12586   GHOSTnet GmbH
 # RU  AS21453   Flex Ltd.
+# RU  AS21453   Flex Ltd.
 # SE  AS8473    Bahnhof AB
 # SE  AS8473    Bahnhof AB
 # SE  AS29518   Bredband2 AB
 # SE  AS29518   Bredband2 AB
 # SE  AS29518   Bredband2 AB
+# TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
+# TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
 # TR  AS9121    Turk Telekomunikasyon Anonim Sirketi
@@ -38736,6 +38974,7 @@
 # RU  AS201147  DAGSVYAZ TELECOM
 # RU  AS201147  DAGSVYAZ TELECOM
 # RU  AS201147  DAGSVYAZ TELECOM
+# RU  AS201147  DAGSVYAZ TELECOM
 # RU  AS201593  Technologii svyazi Ltd.
 # UA  AS204584  Qnet LLC
 # UA  AS197520  UnionCOM Ltd
@@ -38761,10 +39000,12 @@
 # RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
 # TR  AS12735   TurkNet Iletisim Hizmetleri A.S.
+# TR  AS12735   TurkNet Iletisim Hizmetleri A.S.
 # RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
 # RU  AS42116   JSC "ER-Telecom Holding"
 # RU  AS42683   JSC "ER-Telecom Holding"
+# RU  AS42682   JSC "ER-Telecom Holding"
 # RU  AS42682   JSC "ER-Telecom Holding"
 # RU  AS42682   JSC "ER-Telecom Holding"
 # RU  AS42682   JSC "ER-Telecom Holding"
@@ -39416,6 +39657,7 @@
 # US  AS701     Verizon Business
 # US  AS701     Verizon Business
 # US  AS701     Verizon Business
+# US  AS701     Verizon Business
 # US  AS16509   Amazon.com, Inc.
 # US  AS16509   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
@@ -39669,6 +39911,7 @@
 # JP  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # JP  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # JP  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+# HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
@@ -40040,6 +40283,7 @@
 # CN  AS4812    China Telecom (Group)
 # CN  AS4812    China Telecom (Group)
 # CN  AS4812    China Telecom (Group)
+# CN  AS4812    China Telecom (Group)
 # VN  AS24173   Netnam Company
 # VN  AS24173   Netnam Company
 # CN  -         -
@@ -40128,6 +40372,7 @@
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
+# CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4812    China Telecom (Group)
 # CN  AS4812    China Telecom (Group)
 # CN  AS4812    China Telecom (Group)
@@ -40201,6 +40446,8 @@
 # TG  AS36924   GVA Cote d'Ivoire SAS
 # TG  AS36924   GVA Cote d'Ivoire SAS
 # TG  AS36924   GVA Cote d'Ivoire SAS
+# TG  AS36924   GVA Cote d'Ivoire SAS
+# ZA  AS328471  HERO TELECOMS (PTY) LTD
 # ZA  AS328471  HERO TELECOMS (PTY) LTD
 # ZA  AS328471  HERO TELECOMS (PTY) LTD
 # ZA  AS328471  HERO TELECOMS (PTY) LTD
@@ -40215,6 +40462,7 @@
 # KE  AS327813  Host Africa (Pty) Ltd
 # KE  AS327813  Host Africa (Pty) Ltd
 # ZA  AS37662   West Indian Ocean Cable Company
+# ZA  AS328480  Too Much Wifi
 # NG  AS29465   MTN NIGERIA Communication limited
 # NG  AS29465   MTN NIGERIA Communication limited
 # NG  AS29465   MTN NIGERIA Communication limited
@@ -40267,6 +40515,7 @@
 # ZA  AS328288  Belanet cc
 # GH  AS29614   Ghana Telecommunications Company Limited
 # ZA  AS327984  Fibre Stream PTY Ltd
+# BF  AS37577   Orange Burkina Faso
 # BF  AS37577   Orange Burkina Faso
 # BF  AS37577   Orange Burkina Faso
 # BF  AS37577   Orange Burkina Faso
@@ -40376,6 +40625,7 @@
 # KE  AS328856  VIJIJI CONNECT LIMITED
 # KE  AS328856  VIJIJI CONNECT LIMITED
 # KE  AS328856  VIJIJI CONNECT LIMITED
+# KE  AS328856  VIJIJI CONNECT LIMITED
 # KE  AS329422  SAFHOME FIBRE LIMITED
 # KE  AS329422  SAFHOME FIBRE LIMITED
 # KE  AS329422  SAFHOME FIBRE LIMITED
@@ -40402,6 +40652,7 @@
 # KE  AS329422  SAFHOME FIBRE LIMITED
 # KE  AS329422  SAFHOME FIBRE LIMITED
 # ZA  AS328723  Telasera Technologies PTY LTD
+# KE  AS329409  JIJI FIBER LTD
 # ZA  AS329401  Fastr Connect (Pty) Ltd
 # CI  AS29571   Orange Côte d'Ivoire
 # CI  AS29571   Orange Côte d'Ivoire
@@ -40835,6 +41086,7 @@
 # NG  AS328528  NetIT Solutions LTD
 # NG  AS328528  NetIT Solutions LTD
 # NG  AS328528  NetIT Solutions LTD
+# NG  AS328528  NetIT Solutions LTD
 # NG  AS328658  De Choicetech Integrated Ltd
 # ZA  AS328810  Techwood Trading (Pty) Ltd.
 # GM  AS328488  DK Telecom Ltd
@@ -40850,6 +41102,7 @@
 # CG  AS327829  SKYTIC TELECOM
 # CM  AS36912   Orange Cameroun SA
 # CM  AS36912   Orange Cameroun SA
+# ZA  AS37457   Telkom SA Ltd.
 # ZA  AS37457   Telkom SA Ltd.
 # VN  AS38731   Vietel - CHT Compamy Ltd
 # VN  AS45544   SUPERDATA-VN
@@ -40874,6 +41127,7 @@
 # VN  AS140825  Thien Quang Digital technology joint stock company
 # PK  AS136969  KK Networks (Pvt) Ltd.
 # PK  AS136969  KK Networks (Pvt) Ltd.
+# SG  AS138608  Cloud Host Pte Ltd
 # SG  AS138608  Cloud Host Pte Ltd
 # TH  AS5065    Bunny Communications
 # BR  AS396356  Latitude.sh
@@ -40958,6 +41212,7 @@
 # HK  AS133380  Layerstack Limited
 # VN  AS151858  INTERDIGI JOINT STOCK COMPANY
 # SG  AS136565  CyberWorld
+# TH  AS134240  Super Broadband Network Company Limited
 # HK  AS40065   CNSERVERS LLC
 # IN  AS132445  Khetan Cable Network Pvt. Limited
 # IN  AS131210  YASHTEL1
@@ -41359,6 +41614,7 @@
 # VN  AS131423  Branch of Long Van System Solution JSC - Hanoi
 # VN  AS131423  Branch of Long Van System Solution JSC - Hanoi
 # HK  AS62610   Zenlayer Inc
+# ID  -         -
 # IN  AS394695  PDR
 # IN  AS17426   Primesoftex Ltd
 # IN  AS135852  Galaxynet Connections Private Limited
@@ -41962,6 +42218,7 @@
 # ID  AS132669  PT Globalnet Multi Data
 # BD  AS63526   Systems Solutions & development Technologies Limited
 # BD  AS63526   Systems Solutions & development Technologies Limited
+# BD  AS63526   Systems Solutions & development Technologies Limited
 # BD  AS139841  STAR COMMUNICATION
 # BD  AS139841  STAR COMMUNICATION
 # ID  AS136107  PT. Tujuh Ion Indonesia
@@ -42022,6 +42279,7 @@
 # BD  AS58682   Level3 Carrier Ltd.
 # BD  AS58682   Level3 Carrier Ltd.
 # BD  AS58682   Level3 Carrier Ltd.
+# BD  AS58682   Level3 Carrier Ltd.
 # BD  AS63969   Race Online Limited
 # JP  AS206092  F.N.S. HOLDINGS LIMITED
 # IN  AS138746  Live Fibernet
@@ -42046,6 +42304,7 @@
 # PH  AS151066  Imperial network inc
 # PH  AS151066  Imperial network inc
 # PH  AS151066  Imperial network inc
+# VN  AS135918  VIET DIGITAL TECHNOLOGY LIABILITY COMPANY
 # VN  AS135918  VIET DIGITAL TECHNOLOGY LIABILITY COMPANY
 # TW  AS9924    Taiwan Fixed Network, Telco and Network Service Provider.
 # ID  AS63859   PT. Eka Mas Republik
@@ -42201,6 +42460,7 @@
 # IN  AS132925  Ideastack Solutions Private Limited
 # BD  AS138649  Sarker Net
 # BD  AS138649  Sarker Net
+# BD  AS138649  Sarker Net
 # BD  AS58689   ICC Communication
 # BD  AS132298  Antaranga Dot Com Ltd
 # BD  AS132298  Antaranga Dot Com Ltd
@@ -42305,6 +42565,7 @@
 # VN  AS135905  VIETNAM POSTS AND TELECOMMUNICATIONS GROUP
 # US  AS138152  YISU CLOUD LTD
 # NP  AS134995  I. ZONE PVT. LTD
+# NP  AS134995  I. ZONE PVT. LTD
 # HK  AS142403  YISU CLOUD LTD
 # ID  AS136052  PT Cloud Hosting Indonesia
 # IN  AS139508  Wide Netcom India
@@ -42360,6 +42621,7 @@
 # PK  AS151330  PLAY BROADBAND (PRIVATE) LIMITED
 # PK  AS152605  Z COM NETWORKS
 # PK  AS152605  Z COM NETWORKS
+# PK  AS152605  Z COM NETWORKS
 # BD  AS137868  Star Internet Service
 # BD  AS137868  Star Internet Service
 # BD  AS137868  Star Internet Service
@@ -42378,6 +42640,7 @@
 # BD  AS137868  Star Internet Service
 # BD  AS137868  Star Internet Service
 # BD  AS137868  Star Internet Service
+# IN  AS137095  Dm Lot Infotech Solutions Private Limited
 # IN  AS140122  Omnet Infratech Pvt Ltd
 # PK  AS151330  PLAY BROADBAND (PRIVATE) LIMITED
 # PK  AS151330  PLAY BROADBAND (PRIVATE) LIMITED
@@ -42573,6 +42836,7 @@
 # IN  AS140171  Reis Network Solutions
 # BD  AS141351  Rural Development Project Network
 # BD  AS141351  Rural Development Project Network
+# PK  AS141372  Logitech Cable (Private) Limited
 # ID  AS138089  PT.Global Media Data Prima
 # IN  AS141319  Net Hub
 # IN  AS141339  Lalat Internet Service Pvt Ltd
@@ -42593,7 +42857,9 @@
 # BD  AS141412  RAMDIA ONLINE
 # BD  AS141412  RAMDIA ONLINE
 # BD  AS141412  RAMDIA ONLINE
+# BD  AS141412  RAMDIA ONLINE
 # IN  AS137166  Satellite Netcom Private Limited
+# BD  AS141417  M/S Bhola Dot Net
 # IN  AS138298  A2j Data Services Pvt. Ltd.
 # BD  AS63961   Bangladesh Research and Education Network (BdREN)
 # PK  AS138955  Brisktel Private Limited
@@ -42788,6 +43054,7 @@
 # IN  AS134032  INFONET COMM ENTERPRISES
 # IN  AS134290  Arrow Touch Wireless Internet Private Limited
 # IN  AS135234  SHERIE PLEXUS ISP PRIVATE LIMITED
+# IN  AS135234  SHERIE PLEXUS ISP PRIVATE LIMITED
 # BD  AS142627  Multilink International
 # BD  AS142627  Multilink International
 # BD  AS142627  Multilink International
@@ -42880,6 +43147,7 @@
 # IN  AS136306  Texes Connect Private Limited
 # IN  AS138311  Limerick Technologies Pvt Ltd
 # VN  AS135951  Webico Company Limited
+# BD  AS63969   Race Online Limited
 # BD  AS149060  SQUARE NET
 # BD  AS149060  SQUARE NET
 # BD  AS149060  SQUARE NET
@@ -43323,6 +43591,7 @@
 # IN  AS18229   CtrlS
 # BD  AS58689   ICC Communication
 # IN  AS132335  LEAPSWITCH NETWORKS PRIVATE LIMITED
+# PH  AS135025  Nexlogic Telecommunications Network, Inc.
 # TH  AS135034  Planet Communications Asia Public Company Limited
 # TH  AS135034  Planet Communications Asia Public Company Limited
 # IN  AS134863  SP INTERNET TECHNOLOGIES PRIVATE LTD
@@ -43475,6 +43744,7 @@
 # IN  AS133296  Web Werks India Pvt. Ltd.
 # IN  AS9829    National Internet Backbone
 # IN  AS9829    National Internet Backbone
+# IN  AS151690  FAB FIVE NETWORK PRIVATE LIMITED
 # HK  AS55933   Cloudie Limited
 # ES  -         -
 # IN  AS133676  Precious netcom pvt ltd
@@ -43714,6 +43984,7 @@
 # SG  AS56300   MyRepublic Ltd.
 # SG  AS56300   MyRepublic Ltd.
 # SG  AS56300   MyRepublic Ltd.
+# VN  AS151863  PSG JOINT STOCK COMPANY
 # SG  AS133210  EN Technologies Pte Ltd
 # SG  AS133210  EN Technologies Pte Ltd
 # SG  AS133210  EN Technologies Pte Ltd
@@ -43752,10 +44023,12 @@
 # CH  AS34927   iFog GmbH
 # NP  AS17501   WorldLink Communications Pvt Ltd
 # PH  AS151354  MCBROAD IT SOLUTIONS
+# PK  AS150683  FASTTEL BROADBAND (PRIVATE) LIMITED
 # IN  AS59162   U.P. COMMUNICATION SERVICES PVT LTD
 # IN  AS59162   U.P. COMMUNICATION SERVICES PVT LTD
 # ID  AS150191  PT Sarana Intimedia Telematika
 # ID  AS150191  PT Sarana Intimedia Telematika
+# ID  AS151549  PT Sarana Kawan Setia
 # CN  AS138950  Jiangsu Wuxi International IDC network
 # US  AS7018    AT&T Enterprises, LLC
 # US  AS7018    AT&T Enterprises, LLC
@@ -45349,6 +45622,7 @@
 # US  AS36352   HostPapa
 # US  AS36352   HostPapa
 # US  AS36352   HostPapa
+# US  AS36352   HostPapa
 # US  AS26827   EPB Fiber Optics
 # US  AS7018    AT&T Enterprises, LLC
 # US  AS7018    AT&T Enterprises, LLC
@@ -45803,6 +46077,8 @@
 # FR  -         -
 # FR  -         -
 # FR  -         -
+# FR  -         -
+# FR  -         -
 # BA  AS47959   Telinea d.o.o.
 # BA  AS47959   Telinea d.o.o.
 # BA  AS47959   Telinea d.o.o.
@@ -45819,6 +46095,7 @@
 # CH  AS53667   FranTech Solutions
 # CH  AS53667   FranTech Solutions
 # JM  AS40786   Digicel Jamaica
+# US  AS27176   DataWagon LLC
 # PL  AS201814  MEVSPACE sp. z o.o.
 # PL  AS201814  MEVSPACE sp. z o.o.
 # PL  AS201814  MEVSPACE sp. z o.o.
@@ -45951,6 +46228,7 @@
 # US  -         -
 # US  -         -
 # US  AS18779   EGIHosting
+# US  AS13768   Aptum Technologies
 # ZA  AS37100   SEACOM Limited
 # KE  AS37100   SEACOM Limited
 # ZA  AS37100   SEACOM Limited
@@ -45990,6 +46268,7 @@
 # TH  AS23974   Ministry of education
 # TH  AS23974   Ministry of education
 # TW  AS38841   kbro CO. Ltd.
+# CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS38365   Beijing Baidu Netcom Science and Technology Co., Ltd.
 # CN  AS38365   Beijing Baidu Netcom Science and Technology Co., Ltd.
@@ -46173,6 +46452,7 @@
 # CN  AS23724   IDC, China Telecommunications Corporation
 # CN  AS23724   IDC, China Telecommunications Corporation
 # CN  AS23724   IDC, China Telecommunications Corporation
+# CN  AS23724   IDC, China Telecommunications Corporation
 # CN  AS58466   CHINANET Guangdong province network
 # CN  AS58466   CHINANET Guangdong province network
 # CN  AS58466   CHINANET Guangdong province network
@@ -46289,6 +46569,7 @@
 # KR  AS3786    LG DACOM Corporation
 # KR  AS3786    LG DACOM Corporation
 # KR  AS3786    LG DACOM Corporation
+# US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
@@ -46505,6 +46786,7 @@
 # US  AS36352   HostPapa
 # US  AS36352   HostPapa
 # US  AS36352   HostPapa
+# US  AS36352   HostPapa
 # US  AS26077   Nextlink Broadband
 # US  AS396982  Google LLC
 # CA  AS5645    TekSavvy Solutions, Inc.
@@ -46597,6 +46879,7 @@
 # LU  AS199524  G-Core Labs S.A.
 # MQ  AS20776   Outremer Telecom SAS
 # BH  AS51375   STC BAHRAIN B.S.C CLOSED
+# RU  AS12714   PJSC MegaFon
 # RU  AS12714   PJSC MegaFon
 # RU  AS12714   PJSC MegaFon
 # RU  AS12714   PJSC MegaFon
@@ -46849,6 +47132,7 @@
 # GB  AS212396  FyfeWeb Ltd
 # RU  AS43727   KVANT TELECOM
 # BG  AS34295   Geo BG Net SPLtd.
+# NL  AS216071  SERVERS TECH FZCO
 # UA  AS34056   KievNet ISP AS
 # UA  AS34056   KievNet ISP AS
 # UA  AS34056   KievNet ISP AS
@@ -47016,6 +47300,7 @@
 # AE  AS5384    Emirates Internet
 # AE  AS5384    Emirates Internet
 # MD  AS8926    Moldtelecom SA
+# MD  AS8926    Moldtelecom SA
 # IL  AS1680    Cellcom Fixed Line Communication L.P
 # RU  AS28812   PJSC "Bashinformsvyaz"
 # RU  AS28812   PJSC "Bashinformsvyaz"
@@ -47024,6 +47309,7 @@
 # RU  AS50498   JSC "ER-Telecom Holding"
 # RU  AS50543   JSC "ER-Telecom Holding"
 # RU  AS51604   JSC "ER-Telecom Holding"
+# RU  AS44056   Trytek LLC
 # RU  AS44056   Trytek LLC
 # RU  AS44056   Trytek LLC
 # RU  AS61431   TELECOMMUNICATION COMPANY KAMA - LINK LLC.
@@ -47078,12 +47364,15 @@
 # PL  AS201814  MEVSPACE sp. z o.o.
 # PL  AS201814  MEVSPACE sp. z o.o.
 # PL  AS201814  MEVSPACE sp. z o.o.
+# PL  AS201814  MEVSPACE sp. z o.o.
+# PL  AS201814  MEVSPACE sp. z o.o.
 # UA  AS31520   Datagroup Retail
 # UA  AS196740  Teleradiocompany TeleLan LLC
 # UA  AS43139   Maximum-Net LLC
 # FR  AS3215    Orange S.A.
 # IQ  AS203214  Hulum Almustakbal Company for Communication Engineering and Services Ltd
 # IQ  AS203214  Hulum Almustakbal Company for Communication Engineering and Services Ltd
+# SY  AS216472  High Speed For Internet Services L.L.C
 # IL  AS50463   Triple C Cloud Computing Ltd.
 # IL  AS50463   Triple C Cloud Computing Ltd.
 # IL  AS50463   Triple C Cloud Computing Ltd.
@@ -47103,6 +47392,7 @@
 # RU  AS39045   Gazprom telecom LLC
 # RU  AS39045   Gazprom telecom LLC
 # CZ  AS210712  ISP Alliance a.s.
+# RU  -         -
 # RU  -         -
 # RU  -         -
 # CZ  AS48574   T-Mobile Czech Republic a.s.
@@ -47599,6 +47889,7 @@
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
+# CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS24547   Hebei Mobile Communication Company Limited
 # CN  AS24547   Hebei Mobile Communication Company Limited
 # CN  AS24547   Hebei Mobile Communication Company Limited
@@ -47720,6 +48011,7 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # PK  AS132165  Connect Communications
+# PK  AS132165  Connect Communications
 # PK  AS149419  A.A Networks PVT Ltd
 # MY  AS45839   Shinjiru Technology Sdn Bhd
 # MY  AS45839   Shinjiru Technology Sdn Bhd
@@ -47746,6 +48038,7 @@
 # CN  AS151185  China Telecom
 # KR  AS38109   SK Broadband Co Ltd
 # KR  AS38109   SK Broadband Co Ltd
+# CN  AS138982  Hubei Jiangxia IDC
 # TW  AS9416    Hoshin Multimedia Center Inc.
 # CN  AS4808    China Unicom Beijing Province Network
 # CN  AS4808    China Unicom Beijing Province Network
@@ -48058,6 +48351,8 @@
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
+# CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
+# CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # IN  AS131463  STN COMMUNICATION & ADVERTISING PVT LTD
 # JP  AS2516    KDDI CORPORATION
 # TW  AS3462    Data Communication Business Group
@@ -48128,6 +48423,7 @@
 # CN  AS56044   China Mobile communications corporation
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
+# CN  AS138421  China Unicom
 # CN  AS17621   China Unicom Shanghai network
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
@@ -48211,6 +48507,7 @@
 # KR  AS17858   LG POWERCOMM
 # KR  AS17858   LG POWERCOMM
 # KR  AS17858   LG POWERCOMM
+# KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
@@ -48503,6 +48800,7 @@
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
+# CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
@@ -49147,6 +49445,7 @@
 # CN  AS4812    China Telecom (Group)
 # CN  AS4812    China Telecom (Group)
 # CN  AS4812    China Telecom (Group)
+# CN  AS4812    China Telecom (Group)
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS140527  China Telecom
 # CN  AS4134    CHINANET-BACKBONE
@@ -49189,6 +49488,7 @@
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # HK  AS401696  cognetcloud INC
+# ID  AS142362  PT Sukma Sejati Media
 # IN  AS17762   Tata Teleservices Maharashtra Ltd
 # IN  AS17762   Tata Teleservices Maharashtra Ltd
 # IN  AS17762   Tata Teleservices Maharashtra Ltd
@@ -49198,6 +49498,7 @@
 # KR  AS9318    SK Broadband Co Ltd
 # KR  AS9318    SK Broadband Co Ltd
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
+# CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
@@ -49393,6 +49694,7 @@
 # CN  AS137718  Beijing Volcano Engine Technology Co., Ltd.
 # CN  AS137718  Beijing Volcano Engine Technology Co., Ltd.
 # CN  AS137718  Beijing Volcano Engine Technology Co., Ltd.
+# CN  AS137718  Beijing Volcano Engine Technology Co., Ltd.
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS58461   CT-HangZhou-IDC
@@ -49401,6 +49703,7 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS58461   CT-HangZhou-IDC
+# CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
@@ -49459,6 +49762,7 @@
 # PK  AS17557   Pakistan Telecommunication Company Limited
 # IN  AS17488   Hathway IP Over Cable Internet
 # IN  AS17488   Hathway IP Over Cable Internet
+# SG  AS55430   Starhub Ltd
 # SG  AS55430   Starhub Ltd
 # SG  AS55430   Starhub Ltd
 # SG  AS55430   Starhub Ltd
@@ -50100,6 +50404,7 @@
 # VN  AS7552    Viettel Group
 # VN  AS7552    Viettel Group
 # VN  AS7552    Viettel Group
+# VN  AS7552    Viettel Group
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # PK  AS135407  Trans World Enterprise Services (Private) Limited
 # PK  AS135407  Trans World Enterprise Services (Private) Limited
@@ -50120,6 +50425,7 @@
 # CN  AS134768  CHINANET SHAANXI province Cloud Base network
 # CN  AS134768  CHINANET SHAANXI province Cloud Base network
 # CN  AS134768  CHINANET SHAANXI province Cloud Base network
+# CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
@@ -50167,6 +50473,8 @@
 # CN  AS140527  China Telecom
 # CN  AS140527  China Telecom
 # CN  AS4134    CHINANET-BACKBONE
+# CN  AS141679  China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch
+# CN  AS141679  China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch
 # CN  AS141679  China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch
 # CN  AS141679  China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch
 # CN  AS141679  China Telecom Beijing Tianjin Hebei Big Data Industry Park Branch
@@ -50262,6 +50570,9 @@
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
+# IN  AS9829    National Internet Backbone
+# IN  AS9829    National Internet Backbone
+# IN  AS9829    National Internet Backbone
 # IN  AS9829    National Internet Backbone
 # IN  AS9829    National Internet Backbone
 # IN  AS9829    National Internet Backbone
@@ -50466,6 +50777,7 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS38283   CHINANET SiChuan Telecom Internet Data Center
+# CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS38283   CHINANET SiChuan Telecom Internet Data Center
 # CN  AS38283   CHINANET SiChuan Telecom Internet Data Center
@@ -50753,6 +51065,7 @@
 # TW  AS38841   kbro CO. Ltd.
 # TW  AS38841   kbro CO. Ltd.
 # TW  AS38841   kbro CO. Ltd.
+# TW  AS38841   kbro CO. Ltd.
 # JP  AS4685    Asahi Net
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
@@ -50866,6 +51179,7 @@
 # BD  AS23923   Agni Systems Limited
 # BD  AS23923   Agni Systems Limited
 # BD  AS23923   Agni Systems Limited
+# BD  AS23923   Agni Systems Limited
 # PK  AS17557   Pakistan Telecommunication Company Limited
 # PK  AS17557   Pakistan Telecommunication Company Limited
 # PK  AS58895   Ebone Network (PVT.) Limited
@@ -50894,6 +51208,7 @@
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
+# KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
@@ -51129,6 +51444,7 @@
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
+# CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS17816   China Unicom IP network China169 Guangdong province
 # CN  AS17816   China Unicom IP network China169 Guangdong province
 # CN  AS17816   China Unicom IP network China169 Guangdong province
@@ -51337,6 +51653,7 @@
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
+# CN  AS55990   Huawei Cloud Service data center
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
 # CN  AS37963   Hangzhou Alibaba Advertising Co.,Ltd.
@@ -51566,6 +51883,7 @@
 # KR  AS3786    LG DACOM Corporation
 # KR  AS9286    KINX
 # ID  AS131706  PT SELARAS CITRA TERABIT
+# MY  AS9534    Binariang Berhad
 # MY  AS9534    Binariang Berhad
 # MY  AS9534    Binariang Berhad
 # MY  AS9534    Binariang Berhad
@@ -52324,6 +52642,7 @@
 # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 # IN  AS24560   Bharti Airtel Ltd., Telemedia Services
+# IN  AS24560   Bharti Airtel Ltd., Telemedia Services
 # IN  AS9498    BHARTI Airtel Ltd.
 # IN  AS9498    BHARTI Airtel Ltd.
 # IN  AS9498    BHARTI Airtel Ltd.
@@ -52863,6 +53182,8 @@
 # CN  AS134762  CHINANET Liaoning province Dalian MAN network
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
+# CN  AS4134    CHINANET-BACKBONE
+# CN  AS4134    CHINANET-BACKBONE
 # TW  AS38841   kbro CO. Ltd.
 # TW  AS38841   kbro CO. Ltd.
 # TW  AS38841   kbro CO. Ltd.
@@ -53218,6 +53539,7 @@
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
+# CN  AS4837    CHINA UNICOM China169 Backbone
 # PH  AS9299    Philippine Long Distance Telephone Company
 # PH  AS9299    Philippine Long Distance Telephone Company
 # PH  AS9299    Philippine Long Distance Telephone Company
@@ -53236,6 +53558,7 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
+# TH  AS17552   True Online
 # TH  AS17552   True Online
 # TH  AS17552   True Online
 # IN  AS18209   Atria Convergence Technologies Ltd.,
@@ -53403,6 +53726,7 @@
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
+# CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
@@ -53415,6 +53739,7 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # SG  AS4773    MobileOne Ltd. Mobile/Internet Service Provider Singapore
+# IN  AS9498    BHARTI Airtel Ltd.
 # IN  AS9498    BHARTI Airtel Ltd.
 # IN  AS9498    BHARTI Airtel Ltd.
 # IN  AS9498    BHARTI Airtel Ltd.
@@ -53450,6 +53775,7 @@
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
+# CN  AS4837    CHINA UNICOM China169 Backbone
 # HK  AS9908    HK Cable TV Ltd
 # HK  AS9908    HK Cable TV Ltd
 # AU  AS38195   Superloop
@@ -53468,6 +53794,7 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS133776  Quanzhou
+# CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
@@ -53565,6 +53892,7 @@
 # JP  AS17676   SoftBank Corp.
 # PH  AS135607  Infinivan Incorporated
 # RU  AS41794   Sibirskie Seti Ltd.
+# RU  AS202279  STATE UNITARY ENTERPRISE OF THE DONETSK PEOPLE'S REPUBLIC "REPUBLICAN TELECOMMUNICATIONS OPERATOR"
 # RU  AS202279  STATE UNITARY ENTERPRISE OF THE DONETSK PEOPLE'S REPUBLIC "REPUBLICAN TELECOMMUNICATIONS OPERATOR"
 # RU  AS202279  STATE UNITARY ENTERPRISE OF THE DONETSK PEOPLE'S REPUBLIC "REPUBLICAN TELECOMMUNICATIONS OPERATOR"
 # RU  AS25513   PJSC Moscow city telephone network
@@ -53825,6 +54153,8 @@
 # US  AS31898   Oracle Corporation
 # US  AS31898   Oracle Corporation
 # US  AS31898   Oracle Corporation
+# US  AS31898   Oracle Corporation
+# US  AS31898   Oracle Corporation
 # SG  AS31898   Oracle Corporation
 # SG  AS31898   Oracle Corporation
 # AE  AS31898   Oracle Corporation
@@ -53942,6 +54272,9 @@
 # DE  AS36680   Netiface LLC
 # DE  AS36680   Netiface LLC
 # DE  AS36680   Netiface LLC
+# DE  AS36680   Netiface LLC
+# DE  AS36680   Netiface LLC
+# DE  AS36680   Netiface LLC
 # US  AS36680   Netiface LLC
 # US  AS36680   Netiface LLC
 # US  AS36680   Netiface LLC
@@ -53976,6 +54309,8 @@
 # US  AS36680   Netiface LLC
 # US  AS36680   Netiface LLC
 # US  AS36680   Netiface LLC
+# US  AS36680   Netiface LLC
+# DE  AS51396   Pfcloud UG
 # DE  AS51396   Pfcloud UG
 # DE  AS51396   Pfcloud UG
 # DE  AS51396   Pfcloud UG
@@ -54343,6 +54678,7 @@
 # US  AS7029    Windstream Communications LLC
 # US  AS7029    Windstream Communications LLC
 # US  AS7029    Windstream Communications LLC
+# US  AS7029    Windstream Communications LLC
 # MX  AS278     Universidad Nacional Autonoma de Mexico
 # MX  AS278     Universidad Nacional Autonoma de Mexico
 # MX  AS278     Universidad Nacional Autonoma de Mexico
@@ -54494,6 +54830,7 @@
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
+# US  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
@@ -54576,6 +54913,7 @@
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
+# US  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
@@ -54587,6 +54925,7 @@
 # DE  AS14061   DigitalOcean, LLC
 # US  AS13490   Buckeye Cablevision, Inc.
 # US  AS13490   Buckeye Cablevision, Inc.
+# TH  AS131090  National Telecom Public Company Limited
 # TH  AS131090  National Telecom Public Company Limited
 # UA  AS15895   "Kyivstar" PJSC
 # UA  AS15895   "Kyivstar" PJSC
@@ -54723,6 +55062,7 @@
 # US  AS16591   Google Fiber Inc.
 # US  AS16591   Google Fiber Inc.
 # US  AS16591   Google Fiber Inc.
+# US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
@@ -56133,6 +56473,7 @@
 # BR  AS262645  BrasilNET Telecomunicações do Parana LTDA
 # BR  AS264197  NETMANIA LTDA ME
 # BR  AS264206  Mixconect Telecom Ltda ME
+# HK  AS54994   Meteverse Limited.
 # AR  AS265798  LEVEL SEVEN SRL
 # AR  AS265798  LEVEL SEVEN SRL
 # AR  AS265798  LEVEL SEVEN SRL
@@ -56264,6 +56605,7 @@
 # BR  AS263915  Connectronic Servicos Ltda
 # BR  AS263915  Connectronic Servicos Ltda
 # BR  AS263915  Connectronic Servicos Ltda
+# BR  AS263927  Marcio Morguenroth EPP
 # BR  AS263924  Sonik Serviços de Comunicação LTDA
 # BR  AS52564   Biazi Telecom
 # DE  AS214196  Vladylsav Naumets
@@ -56336,6 +56678,7 @@
 # DE  AS680     Verein zur Foerderung eines Deutschen Forschungsnetzes e.V.
 # FR  AS9009    M247 Europe SRL
 # FR  AS9009    M247 Europe SRL
+# ES  AS198404  RENTEL WIFI, S.L.
 # IN  AS14061   DigitalOcean, LLC
 # IN  AS14061   DigitalOcean, LLC
 # IN  AS14061   DigitalOcean, LLC
@@ -56813,6 +57156,7 @@
 # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+# PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 # US  AS63949   Akamai Connected Cloud
 # DE  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
@@ -56821,6 +57165,7 @@
 # US  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
+# CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
@@ -56917,6 +57262,7 @@
 # US  AS12119   ITV-3
 # CN  AS17621   China Unicom Shanghai network
 # CN  AS58519   Cloud Computing Corporation
+# ID  AS139994  PT XL Axiata Tbk
 # ID  AS139994  PT XL Axiata Tbk
 # RO  AS214209  Internet Magnate (Pty) Ltd
 # RO  AS214209  Internet Magnate (Pty) Ltd
@@ -57176,6 +57522,7 @@
 # CA  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
+# DE  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
@@ -57290,8 +57637,10 @@
 # US  AS31898   Oracle Corporation
 # US  AS26077   Nextlink Broadband
 # US  AS12083   WideOpenWest Finance LLC
+# CN  AS58593   Shanghai Blue Cloud Technology Co.,Ltd
 # US  -         -
 # US  -         -
+# MX  AS14593   Space Exploration Technologies Corporation
 # MX  AS14593   Space Exploration Technologies Corporation
 # CO  AS14593   Space Exploration Technologies Corporation
 # AR  AS14593   Space Exploration Technologies Corporation
@@ -57534,6 +57883,7 @@
 # CN  AS136197  Xiong'an, Hebei Province, P.R.China.
 # BR  AS31898   Oracle Corporation
 # BR  AS31898   Oracle Corporation
+# BR  AS31898   Oracle Corporation
 # US  AS31898   Oracle Corporation
 # US  AS31898   Oracle Corporation
 # US  AS31898   Oracle Corporation
@@ -57741,6 +58091,8 @@
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
+# US  AS396982  Google LLC
+# US  AS396982  Google LLC
 # BE  AS396982  Google LLC
 # BE  AS396982  Google LLC
 # BE  AS396982  Google LLC
@@ -57794,6 +58146,8 @@
 # BE  AS396982  Google LLC
 # BE  AS396982  Google LLC
 # BE  AS396982  Google LLC
+# BE  AS396982  Google LLC
+# HK  AS396982  Google LLC
 # HK  AS396982  Google LLC
 # HK  AS396982  Google LLC
 # HK  AS396982  Google LLC
@@ -58396,6 +58750,7 @@
 # NL  AS216071  SERVERS TECH FZCO
 # NL  AS216071  SERVERS TECH FZCO
 # NL  AS216071  SERVERS TECH FZCO
+# US  AS40021   Contabo Inc.
 # US  AS40021   Contabo Inc.
 # US  AS40021   Contabo Inc.
 # GB  AS14061   DigitalOcean, LLC
@@ -59690,6 +60045,7 @@
 # PL  AS16276   OVH SAS
 # FR  AS16276   OVH SAS
 # FR  AS16276   OVH SAS
+# SA  AS31898   Oracle Corporation
 # KZ  AS21299   Kar-Tel LLC
 # KZ  AS21299   Kar-Tel LLC
 # DE  AS3209    Vodafone GmbH
@@ -59707,6 +60063,7 @@
 # DE  AS3209    Vodafone GmbH
 # KR  AS31898   Oracle Corporation
 # KR  AS31898   Oracle Corporation
+# CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
@@ -59963,6 +60320,7 @@
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
+# SG  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
@@ -60041,6 +60399,7 @@
 # IN  AS20473   The Constant Company, LLC
 # IN  AS20473   The Constant Company, LLC
 # IN  AS20473   The Constant Company, LLC
+# FR  AS20473   The Constant Company, LLC
 # DK  AS834     IPXO LLC
 # JP  AS834     IPXO LLC
 # JP  AS834     IPXO LLC
@@ -60239,12 +60598,14 @@
 # FR  AS16276   OVH SAS
 # FR  AS16276   OVH SAS
 # FR  AS16276   OVH SAS
+# FR  AS16276   OVH SAS
 # ID  AS45102   Alibaba (US) Technology Co., Ltd.
 # ID  AS45102   Alibaba (US) Technology Co., Ltd.
 # US  AS14041   University Corporation for Atmospheric Research
 # ES  AS35699   Adamo Telecom Iberia S.A.
 # CH  AS62044   Zscaler Switzerland GmbH
 # CH  AS62044   Zscaler Switzerland GmbH
+# CH  AS62044   Zscaler Switzerland GmbH
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
@@ -60791,6 +61152,7 @@
 # FI  AS396982  Google LLC
 # FI  AS396982  Google LLC
 # FI  AS396982  Google LLC
+# US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
 # US  AS396982  Google LLC
@@ -60976,6 +61338,7 @@
 # US  AS53755   Input Output Flood LLC
 # MX  AS3484    Instituto Politecnico Nacional
 # MX  AS11172   Alestra, S. de R.L. de C.V.
+# CO  AS266757  SATELITAL TELECOMUNICACIONES S.A.C
 # AR  AS14593   Space Exploration Technologies Corporation
 # AR  AS14593   Space Exploration Technologies Corporation
 # PE  AS64151   EDGEUNO ARGENTINA S.A.
@@ -61002,10 +61365,12 @@
 # MX  AS13591   Mexico Red de Telecomunicaciones, S. de R.L. de C.V.
 # MX  AS13591   Mexico Red de Telecomunicaciones, S. de R.L. de C.V.
 # GB  AS25135   Vodafone Limited
+# DO  AS6400    Compañía Dominicana de Teléfonos S. A.
 # GE  AS35805   JSC "Silknet"
 # CZ  AS174     Cogent Communications, LLC
 # BR  AS14593   Space Exploration Technologies Corporation
 # US  AS21699   IO INC
+# JP  AS212238  Datacamp Limited
 # JP  AS212238  Datacamp Limited
 # US  AS20473   The Constant Company, LLC
 # US  AS20473   The Constant Company, LLC
@@ -61021,6 +61386,7 @@
 # US  AS212238  Datacamp Limited
 # GB  AS212238  Datacamp Limited
 # AR  AS272030  SMARTNET S.R.L.
+# PL  AS201814  MEVSPACE sp. z o.o.
 # PL  AS201814  MEVSPACE sp. z o.o.
 # PL  AS201814  MEVSPACE sp. z o.o.
 # PL  AS201814  MEVSPACE sp. z o.o.
@@ -61143,6 +61509,7 @@
 # FR  AS138915  Kaopu Cloud HK Limited
 # FR  AS138915  Kaopu Cloud HK Limited
 # AR  AS174     Cogent Communications, LLC
+# AR  AS267900  ESTABLECIMIENTO CASCADA BLANCA S.A
 # US  -         -
 # US  -         -
 # MY  AS31898   Oracle Corporation
@@ -61158,7 +61525,15 @@
 # HU  AS5483    Magyar Telekom Plc.
 # FR  AS16276   OVH SAS
 # FR  AS16276   OVH SAS
+# FR  AS16276   OVH SAS
 # GR  AS29247   Ote SA (Hellenic Telecommunications Organisation)
+# DE  -         -
+# DE  -         -
+# DE  -         -
+# DE  -         -
+# DE  -         -
+# DE  -         -
+# DE  -         -
 # DE  -         -
 # DE  -         -
 # DE  -         -
@@ -61372,6 +61747,7 @@
 # RU  AS60246   Consumer Internet Cooperative PG-19
 # UA  AS211101  Nasteka Maksim Viktorovich
 # UA  AS211101  Nasteka Maksim Viktorovich
+# UA  AS211101  Nasteka Maksim Viktorovich
 # IT  AS1267    WIND TRE S.P.A.
 # IT  AS1267    WIND TRE S.P.A.
 # IT  AS1267    WIND TRE S.P.A.
@@ -61408,6 +61784,7 @@
 # US  AS137409  GSL Networks Pty LTD
 # US  AS137409  GSL Networks Pty LTD
 # US  AS137409  GSL Networks Pty LTD
+# FR  AS215114  Stevan Durand--L'Hours t/a SLBCLOUD
 # FR  AS215114  Stevan Durand--L'Hours t/a SLBCLOUD
 # US  AS137409  GSL Networks Pty LTD
 # NL  AS207043  DEDIK SERVICES LIMITED
@@ -62159,6 +62536,7 @@
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
+# SG  AS14061   DigitalOcean, LLC
 # IN  AS9498    BHARTI Airtel Ltd.
 # IN  AS9498    BHARTI Airtel Ltd.
 # IN  AS9498    BHARTI Airtel Ltd.
@@ -62235,6 +62613,7 @@
 # RO  AS212238  Datacamp Limited
 # RO  AS212238  Datacamp Limited
 # GB  AS60068   Datacamp Limited
+# GB  -         -
 # GB  -         -
 # GB  -         -
 # BR  AS7738    V tal
@@ -62317,7 +62696,9 @@
 # US  -         -
 # US  -         -
 # US  -         -
+# US  -         -
 # CA  -         -
+# US  AS14962   NCR Voyix Corporation
 # US  AS14962   NCR Voyix Corporation
 # US  AS14962   NCR Voyix Corporation
 # US  AS14962   NCR Voyix Corporation
@@ -63991,6 +64372,7 @@
 # BJ  AS37292   Omnium des Telecom et de l'Internet (OTI Telecom)
 # BJ  AS37292   Omnium des Telecom et de l'Internet (OTI Telecom)
 # BJ  AS37292   Omnium des Telecom et de l'Internet (OTI Telecom)
+# BJ  AS37292   Omnium des Telecom et de l'Internet (OTI Telecom)
 # ZA  AS37358   BitCo
 # MA  AS6713    Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
 # MA  AS6713    Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
@@ -64002,6 +64384,7 @@
 # MA  AS6713    Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
 # MA  AS6713    Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
 # KE  AS36926   Airtel Networks Kenya Limited
+# EG  AS8452    TE-AS
 # EG  AS8452    TE-AS
 # EG  AS8452    TE-AS
 # PK  AS23674   Nayatel (Pvt) Ltd
@@ -64043,6 +64426,7 @@
 # US  AS8796    FASTNET DATA INC
 # US  AS8796    FASTNET DATA INC
 # HK  AS54801   Zillion Network Inc.
+# HK  AS142403  YISU CLOUD LTD
 # HK  AS142403  YISU CLOUD LTD
 # HK  AS142403  YISU CLOUD LTD
 # HK  AS142403  YISU CLOUD LTD
@@ -64206,6 +64590,7 @@
 # FR  AS51167   Contabo GmbH
 # DE  AS60068   Datacamp Limited
 # DE  AS60068   Datacamp Limited
+# DE  AS60068   Datacamp Limited
 # US  AS60068   Datacamp Limited
 # ZA  AS37611   AFRIHOST SP (PTY) LTD
 # ZA  AS37611   AFRIHOST SP (PTY) LTD
@@ -64299,6 +64684,7 @@
 # RU  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # US  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # US  AS61112   AkileCloud Network
+# JP  AS401615  ACCK LLC
 # US  AS138152  YISU CLOUD LTD
 # US  AS138152  YISU CLOUD LTD
 # US  AS138152  YISU CLOUD LTD
@@ -64371,6 +64757,7 @@
 # EC  AS27947   Telconet S.A
 # EC  AS27947   Telconet S.A
 # EC  AS27947   Telconet S.A
+# EC  AS27947   Telconet S.A
 # JP  AS2514    NTT PC Communications, Inc.
 # IN  AS132335  LEAPSWITCH NETWORKS PRIVATE LIMITED
 # BD  AS59365   BD Networks
@@ -64406,6 +64793,7 @@
 # AU  AS4764    Aussie Broadband
 # AU  AS4764    Aussie Broadband
 # AU  AS4764    Aussie Broadband
+# GB  AS786     Jisc Services Limited
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
@@ -64430,6 +64818,8 @@
 # DE  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
+# US  AS14061   DigitalOcean, LLC
+# US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
@@ -65286,11 +65676,13 @@
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
+# US  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
+# UA  AS13188   CONTENT DELIVERY NETWORK LTD
 # UA  AS13188   CONTENT DELIVERY NETWORK LTD
 # UA  AS13188   CONTENT DELIVERY NETWORK LTD
 # UA  AS13188   CONTENT DELIVERY NETWORK LTD
@@ -65305,6 +65697,7 @@
 # UA  AS13188   CONTENT DELIVERY NETWORK LTD
 # UA  AS13188   CONTENT DELIVERY NETWORK LTD
 # EE  AS198068  P.A.G.M. OU
+# TR  AS51559   Netinternet Bilisim Teknolojileri AS
 # US  AS11492   CABLE ONE, INC.
 # JP  AS9370    SAKURA Internet Inc.
 # ID  AS149360  PT Indo Telemedia Solusi
@@ -65499,6 +65892,7 @@
 # CI  AS29571   Orange Côte d'Ivoire
 # CI  AS29571   Orange Côte d'Ivoire
 # CI  AS29571   Orange Côte d'Ivoire
+# CI  AS29571   Orange Côte d'Ivoire
 # MA  AS6713    Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
 # GB  AS214441  LHY TECHNOLOGIES PRIVATE LIMITED
 # VN  AS152989  System 443 Company Limited
@@ -65523,6 +65917,7 @@
 # PY  AS265728  FLYNET SRL
 # PY  AS265728  FLYNET SRL
 # PY  AS265728  FLYNET SRL
+# ZA  AS29286   SKYLOGIC S.P.A.
 # PK  AS137047  TELECOMMUNICATION AND TECHNOLOGY MASTERS (PVT.) LIMITED
 # PK  AS137047  TELECOMMUNICATION AND TECHNOLOGY MASTERS (PVT.) LIMITED
 # PK  AS137047  TELECOMMUNICATION AND TECHNOLOGY MASTERS (PVT.) LIMITED
@@ -65705,6 +66100,7 @@
 # FR  AS51167   Contabo GmbH
 # FR  AS51167   Contabo GmbH
 # FR  AS51167   Contabo GmbH
+# FR  AS51167   Contabo GmbH
 # IN  AS31898   Oracle Corporation
 # IN  AS31898   Oracle Corporation
 # IN  AS31898   Oracle Corporation
@@ -65722,6 +66118,7 @@
 # SG  AS31898   Oracle Corporation
 # SG  AS31898   Oracle Corporation
 # SG  AS31898   Oracle Corporation
+# CN  -         -
 # CN  -         -
 # CN  -         -
 # CN  -         -
@@ -65841,6 +66238,7 @@
 # US  AS33566   Knoxville Utilities Board
 # NL  AS214677  Matteo Martelloni trading as DELUXHOST
 # GB  -         -
+# US  AS398324  Censys, Inc.
 # US  AS398324  Censys, Inc.
 # US  AS398324  Censys, Inc.
 # US  AS398324  Censys, Inc.
@@ -66459,9 +66857,12 @@
 # ID  AS150436  Byteplus Pte. Ltd.
 # ID  AS150436  Byteplus Pte. Ltd.
 # ID  AS150436  Byteplus Pte. Ltd.
+# ID  AS150436  Byteplus Pte. Ltd.
 # JP  AS58791   GMO Internet Group, Inc.
 # VN  AS131392  GMO-Z.com Runsystem Joint Stock Company
 # VN  AS131392  GMO-Z.com Runsystem Joint Stock Company
+# AU  AS58507   Wireline
+# AU  -         -
 # AU  -         -
 # AU  -         -
 # AU  -         -
@@ -66491,6 +66892,7 @@
 # IN  AS58898   Rainbow communications India Pvt Ltd
 # IN  AS58898   Rainbow communications India Pvt Ltd
 # PK  AS153533  SHAHRAM TELECOM PRIVATE LIMITED
+# BD  AS141385  iNet
 # BD  AS137385  Saddam Hossain t/a Asian Network
 # BD  AS137385  Saddam Hossain t/a Asian Network
 # BD  AS137385  Saddam Hossain t/a Asian Network
@@ -66518,8 +66920,10 @@
 # VN  AS150895  EZ TECHNOLOGY COMPANY LIMITED
 # VN  AS135918  VIET DIGITAL TECHNOLOGY LIABILITY COMPANY
 # IN  AS152547  Syncevo Technologies Private Limited
+# JP  AS36351   IBM Cloud
 # CN  AS17623   China Unicom Shenzen network
 # AU  -         -
+# FR  AS12876   SCALEWAY S.A.S.
 # FR  AS12876   SCALEWAY S.A.S.
 # FR  AS12876   SCALEWAY S.A.S.
 # FR  AS12876   SCALEWAY S.A.S.
@@ -66682,6 +67086,7 @@
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
+# SG  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
@@ -66741,6 +67146,7 @@
 # PK  AS142647  Nasstec Airnet Networks Private Limited
 # PK  AS142647  Nasstec Airnet Networks Private Limited
 # PK  AS142647  Nasstec Airnet Networks Private Limited
+# ID  AS141127  PT Anugerah Cimanuk Raya
 # US  AS399275  Solid Systems LLC
 # US  AS397731  EliteWork LLC
 # HK  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
@@ -66786,6 +67192,7 @@
 # SG  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # SG  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # SG  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+# PH  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # PH  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # PH  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # US  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
@@ -67208,6 +67615,7 @@
 # US  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # US  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # VN  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
+# VN  AS135377  UCLOUD INFORMATION TECHNOLOGY (HK) LIMITED
 # TW  AS142002  Scloud Pte Ltd
 # US  AS142002  Scloud Pte Ltd
 # SG  AS142002  Scloud Pte Ltd
@@ -67512,6 +67920,7 @@
 # DE  AS398705  Censys, Inc.
 # DE  AS398705  Censys, Inc.
 # DE  AS398705  Censys, Inc.
+# DE  AS398705  Censys, Inc.
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
@@ -67538,6 +67947,7 @@
 # DE  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
+# US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
@@ -67610,6 +68020,7 @@
 # GB  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
+# SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
@@ -67819,6 +68230,7 @@
 # BR  AS264238  Link Net Provedor de Internet LTDA
 # BR  AS265405  Imax Wireless Provedor de Internet Ltda
 # BR  AS265393  FIRENET SERVIÇOS DE TELECOMUNICAÇÕES LTDA
+# BR  AS265393  FIRENET SERVIÇOS DE TELECOMUNICAÇÕES LTDA
 # BR  AS263276  BBG TELECOM LTDA
 # MX  AS265509  OPTOENLACES S.A. DE C.V.
 # BR  AS61937   Oquei Telecom Ltda
@@ -67877,6 +68289,7 @@
 # GB  AS61317   Hivelocity LLC
 # GB  AS61317   Hivelocity LLC
 # GB  AS61317   Hivelocity LLC
+# DE  -         -
 # DE  -         -
 # DE  -         -
 # DE  -         -
@@ -68072,6 +68485,7 @@
 # BR  AS266434  MASTER DATA TELECOMUNICACOES LTDA - ME
 # BR  AS266434  MASTER DATA TELECOMUNICACOES LTDA - ME
 # BR  AS266435  THE FIBER INTERNET BANDA LARGA
+# BR  AS28343   UNIFIQUE TELECOMUNICACOES S/A
 # BR  AS28343   UNIFIQUE TELECOMUNICACOES S/A
 # BR  AS266471  Silva Oliveira Serviços de Informatica Ltda
 # AR  AS264849  COOPERATIVA DE ELECTRICIDAD Y S. A. DE DIONISIA LTDA.
@@ -68410,6 +68824,7 @@
 # CL  AS52368   ZAM LTDA.
 # BR  AS266364  RABELO FLORES SERVIÇOS DE MULTIMIDIA LTDA-IGBWEB
 # MX  AS28458   IENTC S DE RL DE CV
+# MX  AS28458   IENTC S DE RL DE CV
 # EC  AS265629  FIBERNET
 # CO  AS265629  FIBERNET
 # BR  AS266360  UTOPIANET INFORMATICA E TELECOMUNICACOES LTDA
@@ -68445,6 +68860,7 @@
 # BR  AS266032  T.A.LUIZ ELETRONICO LTDA - ME
 # BR  AS266032  T.A.LUIZ ELETRONICO LTDA - ME
 # AR  AS265638  CONECTARSE SRL
+# PE  AS271814  NEXTNET SAC
 # PE  AS271814  NEXTNET SAC
 # BR  AS61591   WESTLINK TECNOLOGIA E COMUNICACAO LTDA. - ME
 # AR  AS263244  Iperactive SA
@@ -68581,6 +68997,7 @@
 # VN  AS7552    Viettel Group
 # VN  AS7552    Viettel Group
 # VN  AS38731   Vietel - CHT Compamy Ltd
+# VN  AS7552    Viettel Group
 # VN  AS7552    Viettel Group
 # VN  AS7552    Viettel Group
 # VN  AS7552    Viettel Group
@@ -68994,6 +69411,9 @@
 # DE  AS63949   Akamai Connected Cloud
 # DE  AS63949   Akamai Connected Cloud
 # CA  AS63949   Akamai Connected Cloud
+# US  AS63949   Akamai Connected Cloud
+# US  AS63949   Akamai Connected Cloud
+# US  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
 # US  AS63949   Akamai Connected Cloud
@@ -69958,6 +70378,7 @@
 # US  AS701     Verizon Business
 # US  AS10796   Charter Communications Inc
 # US  AS10796   Charter Communications Inc
+# US  AS10796   Charter Communications Inc
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS33363   Charter Communications, Inc
@@ -70808,6 +71229,7 @@
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
+# US  AS7922    Comcast Cable Communications, LLC
 # US  AS22773   Cox Communications Inc.
 # US  AS22773   Cox Communications Inc.
 # US  AS22773   Cox Communications Inc.
@@ -70869,6 +71291,7 @@
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
 # US  AS14618   Amazon.com, Inc.
+# US  AS7029    Windstream Communications LLC
 # US  AS33363   Charter Communications, Inc
 # US  AS33363   Charter Communications, Inc
 # SG  AS14061   DigitalOcean, LLC
@@ -70914,6 +71337,7 @@
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
 # US  AS7922    Comcast Cable Communications, LLC
+# US  AS7922    Comcast Cable Communications, LLC
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS63835   CT-HuNan-Changsha-IDC
@@ -70927,6 +71351,7 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS151823  China Telecom
 # CN  AS151823  China Telecom
+# CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
 # CN  AS45090   Shenzhen Tencent Computer Systems Company Limited
@@ -71457,6 +71882,7 @@
 # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 # PK  AS9541    Cyber Internet Services (Pvt) Ltd.
+# PK  AS9541    Cyber Internet Services (Pvt) Ltd.
 # NL  AS49981   WorldStream
 # NL  AS49981   WorldStream
 # NL  AS49981   WorldStream
@@ -71581,6 +72007,7 @@
 # JO  AS48832   Jordanian mobile phone services Ltd
 # JP  AS16509   Amazon.com, Inc.
 # AM  AS197834  Ucom CJSC
+# UA  AS39608   Lanet Network Ltd
 # UA  AS39608   Lanet Network Ltd
 # UA  AS39608   Lanet Network Ltd
 # UA  AS39608   Lanet Network Ltd
@@ -72291,6 +72718,7 @@
 # BR  AS53240   Net Onze Provedor de Acesso a Internet Eireli
 # BR  AS53240   Net Onze Provedor de Acesso a Internet Eireli
 # BR  AS52981   Conecta Tecnologia LTDA
+# BR  AS52981   Conecta Tecnologia LTDA
 # BR  AS262268  MAX NET TELECOMUNICACOES
 # BR  AS26599   TELEFÔNICA BRASIL S.A
 # BR  AS28573   Claro NXT Telecomunicacoes Ltda
@@ -72365,6 +72793,8 @@
 # BR  AS28202   MASTER S/A
 # BR  AS28202   MASTER S/A
 # BR  AS28202   MASTER S/A
+# BR  AS28202   MASTER S/A
+# BR  AS262907  BRASIL TECPAR | AMIGO | AVATO
 # BR  AS19182   TELEFÔNICA BRASIL S.A
 # BR  AS28166   Telecom South America Ltda
 # BR  AS262480  CONNECT10 INTERNET EIRELI
@@ -72399,6 +72829,7 @@
 # BR  AS267575  MARANET TELECOM LTDA
 # BR  AS271136  ACK TELECOMUNICACOES LTDA ­ ME
 # BR  AS28178   Networld Provedor e Servicos de Internet Ltda
+# BR  AS262544  RazaoInfo Internet Ltda
 # BR  AS61851   Garra Telecom Ltda
 # BR  AS61851   Garra Telecom Ltda
 # BR  AS26599   TELEFÔNICA BRASIL S.A
@@ -72435,6 +72866,7 @@
 # BR  AS28343   UNIFIQUE TELECOMUNICACOES S/A
 # BR  AS28640   VIPWay Telecomunicações Ltda
 # BR  AS262632  Graja Fibra
+# BR  AS53006   ALGAR TELECOM S/A
 # BR  AS262476  PROVEDOR BRCENTRAL.NET LTDA
 # BR  AS26599   TELEFÔNICA BRASIL S.A
 # BR  AS52612   Alt Informatica Ltda
@@ -72442,6 +72874,7 @@
 # BR  AS52601   BIZZ INTERNET LTDA
 # MX  AS28432   Telecable del Mineral, S. A. de C.V.
 # BR  AS262494  Virtex Telecom
+# BR  AS262342  WZNET TELECOM LTDA
 # BR  AS52611   GROWNET E SERVICOS
 # BR  AS262346  FP Telecomunicacoes Ltda
 # BR  AS262360  NEDEL TELECOM
@@ -72460,6 +72893,7 @@
 # BR  AS28202   MASTER S/A
 # BR  AS28343   UNIFIQUE TELECOMUNICACOES S/A
 # BR  AS28343   UNIFIQUE TELECOMUNICACOES S/A
+# BR  AS262391  ACESSOLINE TELECOMUNICAÇÕES LTDA
 # BR  AS52875   M.I.MONTREAL INFORMATICA LTDA
 # BR  AS18881   TELEFÔNICA BRASIL S.A
 # BR  AS18881   TELEFÔNICA BRASIL S.A
@@ -72478,6 +72912,7 @@
 # BR  AS262688  MHNET TELECOM
 # BR  AS267301  TEUTONET TELECOMUNICACOES LTDA
 # BR  AS263616  Dez Solucoes em Telecomunicacoes LTDA
+# BR  AS263616  Dez Solucoes em Telecomunicacoes LTDA
 # BR  AS262828  Acesse Facil Telecomunicacoes Ltda
 # BR  AS262828  Acesse Facil Telecomunicacoes Ltda
 # BR  AS18881   TELEFÔNICA BRASIL S.A
@@ -72490,8 +72925,11 @@
 # BR  AS26599   TELEFÔNICA BRASIL S.A
 # BR  AS26599   TELEFÔNICA BRASIL S.A
 # BR  AS26599   TELEFÔNICA BRASIL S.A
+# BR  AS26599   TELEFÔNICA BRASIL S.A
+# BR  AS7738    V tal
 # BR  AS7738    V tal
 # BR  AS28573   Claro NXT Telecomunicacoes Ltda
+# BR  AS262673  VERO S.A
 # BR  AS52932   Fibron Telecom
 # BR  AS52932   Fibron Telecom
 # BR  AS52936   ONCABO LTDA
@@ -72501,6 +72939,7 @@
 # BR  AS263636  CALLNET TELECOM
 # BR  AS8167    V tal
 # BR  AS8167    V tal
+# BR  AS18881   TELEFÔNICA BRASIL S.A
 # BR  AS18881   TELEFÔNICA BRASIL S.A
 # BR  AS18881   TELEFÔNICA BRASIL S.A
 # BR  AS26599   TELEFÔNICA BRASIL S.A
@@ -72637,6 +73076,7 @@
 # NL  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
+# NL  AS14061   DigitalOcean, LLC
 # DE  AS24940   Hetzner Online GmbH
 # RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
@@ -72664,6 +73104,7 @@
 # CH  -         -
 # CH  -         -
 # SA  AS25019   Saudi Telecom Company JSC
+# KZ  AS9198    JSC Kazakhtelecom
 # KZ  AS9198    JSC Kazakhtelecom
 # KZ  AS9198    JSC Kazakhtelecom
 # KZ  AS9198    JSC Kazakhtelecom
@@ -72716,6 +73157,7 @@
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
+# SG  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
@@ -72745,11 +73187,13 @@
 # DE  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
+# DE  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
 # CA  AS14061   DigitalOcean, LLC
 # CA  AS14061   DigitalOcean, LLC
+# NL  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
 # US  AS215540  GLOBAL CONNECTIVITY SOLUTIONS LLP
@@ -72769,6 +73213,7 @@
 # RU  AS42610   PJSC Rostelecom
 # RU  AS8359    MTS PJSC
 # RU  AS8359    MTS PJSC
+# UA  AS13188   CONTENT DELIVERY NETWORK LTD
 # UA  AS13188   CONTENT DELIVERY NETWORK LTD
 # UA  AS13188   CONTENT DELIVERY NETWORK LTD
 # UA  AS13188   CONTENT DELIVERY NETWORK LTD
@@ -72992,6 +73437,7 @@
 # CO  AS3816    COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
 # CO  AS3816    COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
 # CO  AS3816    COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
+# CO  AS3816    COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
 # AR  AS22927   Telefonica de Argentina
 # AR  AS22927   Telefonica de Argentina
 # AR  AS22927   Telefonica de Argentina
@@ -73001,6 +73447,8 @@
 # AR  AS22927   Telefonica de Argentina
 # AR  AS52436   Cable Televisora Color
 # AR  AS52436   Cable Televisora Color
+# CH  AS51852   Private Layer INC
+# CH  AS51852   Private Layer INC
 # CH  AS51852   Private Layer INC
 # CH  AS51852   Private Layer INC
 # CH  AS51852   Private Layer INC
@@ -73050,6 +73498,7 @@
 # CO  AS263210  HV TELEVISION S.A.S
 # CO  AS263210  HV TELEVISION S.A.S
 # CO  AS263210  HV TELEVISION S.A.S
+# CO  AS263210  HV TELEVISION S.A.S
 # BR  AS271205  MEGA FIBRA INFINITY LTDA
 # BR  AS271186  EUNAPOLIS TELECOM LTDA
 # CL  AS14117   Telefonica del Sur S.A.
@@ -73057,6 +73506,7 @@
 # CL  AS14117   Telefonica del Sur S.A.
 # CL  AS14117   Telefonica del Sur S.A.
 # CL  AS14117   Telefonica del Sur S.A.
+# CL  AS27901   Pacifico Cable SPA.
 # CL  AS27901   Pacifico Cable SPA.
 # CL  AS27901   Pacifico Cable SPA.
 # CL  AS27901   Pacifico Cable SPA.
@@ -73167,6 +73617,7 @@
 # BR  AS26599   TELEFÔNICA BRASIL S.A
 # BR  AS18881   TELEFÔNICA BRASIL S.A
 # BR  AS26599   TELEFÔNICA BRASIL S.A
+# BR  AS26599   TELEFÔNICA BRASIL S.A
 # BR  AS18881   TELEFÔNICA BRASIL S.A
 # BR  AS28634   Life Tecnologia Ltda.
 # BR  AS52711   FASTNET TELECOM
@@ -73179,6 +73630,7 @@
 # BR  AS28573   Claro NXT Telecomunicacoes Ltda
 # BR  AS53158   Net Turbo Telecom
 # BR  AS263274  SEICCOM PROVEDOR DE INTERNET LTDA
+# PY  AS270029  MEGANET S.R.L.
 # BR  AS26599   TELEFÔNICA BRASIL S.A
 # BR  AS26599   TELEFÔNICA BRASIL S.A
 # BR  AS52965   1TELECOM SERVICOS DE TECNOLOGIA EM INTERNET LTDA
@@ -73187,6 +73639,7 @@
 # BR  AS28343   UNIFIQUE TELECOMUNICACOES S/A
 # BR  AS262988  Pombonet Telecomunicações e Informática
 # BR  AS28198   SEMPRE TELECOMUNICACOES LTDA
+# BR  AS53006   ALGAR TELECOM S/A
 # BR  AS53006   ALGAR TELECOM S/A
 # BR  AS53006   ALGAR TELECOM S/A
 # BR  AS53006   ALGAR TELECOM S/A
@@ -73231,6 +73684,7 @@
 # BR  AS28573   Claro NXT Telecomunicacoes Ltda
 # BR  AS28573   Claro NXT Telecomunicacoes Ltda
 # BR  AS28573   Claro NXT Telecomunicacoes Ltda
+# BR  AS26599   TELEFÔNICA BRASIL S.A
 # BR  AS28573   Claro NXT Telecomunicacoes Ltda
 # US  -         -
 # US  -         -
@@ -73304,6 +73758,7 @@
 # VN  AS7602    Sai gon Postel Corporation
 # VN  AS7602    Sai gon Postel Corporation
 # VN  AS135944  VinhNam Commercial informatics service corporation
+# VN  AS7602    Sai gon Postel Corporation
 # VN  AS7602    Sai gon Postel Corporation
 # VN  AS7602    Sai gon Postel Corporation
 # VN  AS7602    Sai gon Postel Corporation
@@ -73601,6 +74056,7 @@
 # AR  AS7303    Telecom Argentina S.A.
 # AR  AS7303    Telecom Argentina S.A.
 # AR  AS7303    Telecom Argentina S.A.
+# DO  AS28118   ALTICE DOMINICANA S.A.
 # EC  AS27947   Telconet S.A
 # EC  AS27947   Telconet S.A
 # BO  -         -
@@ -73641,6 +74097,7 @@
 # CL  AS27651   ENTEL CHILE S.A.
 # CL  AS27651   ENTEL CHILE S.A.
 # CL  AS27651   ENTEL CHILE S.A.
+# AR  AS27747   Telecentro S.A.
 # AR  AS27747   Telecentro S.A.
 # AR  AS27747   Telecentro S.A.
 # AR  AS27747   Telecentro S.A.
@@ -74566,6 +75023,7 @@
 # AR  AS7303    Telecom Argentina S.A.
 # CL  AS7418    TELEFÓNICA CHILE S.A.
 # CL  AS7418    TELEFÓNICA CHILE S.A.
+# CL  AS7418    TELEFÓNICA CHILE S.A.
 # AR  AS52308   AGUAS DEL COLORADO SAPEM
 # AR  AS52308   AGUAS DEL COLORADO SAPEM
 # AR  AS52308   AGUAS DEL COLORADO SAPEM
@@ -74955,6 +75413,7 @@
 # CO  AS3816    COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
 # CO  AS3816    COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
 # CO  AS3816    COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
+# ID  AS23693   PT. Telekomunikasi Selular
 # ID  AS23693   PT. Telekomunikasi Selular
 # ID  AS23693   PT. Telekomunikasi Selular
 # ID  AS23693   PT. Telekomunikasi Selular
@@ -75421,6 +75880,8 @@
 # PK  AS17557   Pakistan Telecommunication Company Limited
 # PK  AS17557   Pakistan Telecommunication Company Limited
 # PK  AS17557   Pakistan Telecommunication Company Limited
+# PK  AS17557   Pakistan Telecommunication Company Limited
+# PK  AS17557   Pakistan Telecommunication Company Limited
 # KR  AS17858   LG POWERCOMM
 # KR  AS17858   LG POWERCOMM
 # KR  AS17858   LG POWERCOMM
@@ -75709,6 +76170,7 @@
 # KR  AS4766    Korea Telecom
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
+# CN  AS58461   CT-HangZhou-IDC
 # CN  AS58461   CT-HangZhou-IDC
 # CN  AS58461   CT-HangZhou-IDC
 # CN  AS58461   CT-HangZhou-IDC
@@ -76162,6 +76624,7 @@
 # US  -         -
 # HK  -         -
 # US  AS204770  UAB Cherry Servers
+# BG  AS9009    M247 Europe SRL
 # RU  AS47321   Autonomous Non-Profit Organization "Institute of Engineering Physics"
 # RU  AS61068   OOO "NECSTEL"
 # RU  AS60246   Consumer Internet Cooperative PG-19
@@ -76508,6 +76971,7 @@
 # FI  AS20904   Cinia Oy
 # IT  AS3257    GTT Communications Inc.
 # IT  AS3257    GTT Communications Inc.
+# UA  AS44291   INFOMIR AS
 # ES  AS50926   AXARNET COMUNICACIONES, S.L.
 # PS  AS211057  Astra for Telecommunication and IT Services
 # ES  AS202583  AVATEL TELECOM, SA
@@ -76685,6 +77149,7 @@
 # RO  AS200651  FlokiNET ehf
 # RO  AS200651  FlokiNET ehf
 # RO  AS200651  FlokiNET ehf
+# RO  AS200651  FlokiNET ehf
 # NL  AS49981   WorldStream
 # NL  AS211043  Dedifix BV
 # RO  AS60068   Datacamp Limited
@@ -76845,6 +77310,7 @@
 # IT  AS199536  Angelastri Giuseppe trading as TechDigital
 # SG  AS13213   UK-2 Limited
 # CH  AS59891   FSIT AG
+# AM  AS201986  Arpinet LLC
 # UA  AS199995  Omega Telecom LLC
 # UA  AS199995  Omega Telecom LLC
 # UA  AS199995  Omega Telecom LLC
@@ -76931,6 +77397,7 @@
 # MD  AS43768   OGUZSATLINK SRL
 # MD  AS43768   OGUZSATLINK SRL
 # TR  AS204918  ARINET SECURITY & INTERNET CONSULTANCY LTD
+# US  AS152586  Kuroit
 # IR  AS206854  Lesun communication furtherance engineers Co, (Ltd.)
 # RU  AS51522   ONLINE LLC
 # EE  AS203020  HostRoyale Technologies Pvt Ltd
@@ -77110,6 +77577,7 @@
 # AU  AS38719   Dreamscape Networks Limited
 # RU  AS48614   ITSOFT LLC
 # FR  AS51167   Contabo GmbH
+# PL  AS200918  Pavel Zizka
 # IR  AS204393  Faranet Kavoshgaran Aftab
 # LB  AS206406  C BEYOND s.a.l
 # FR  AS51167   Contabo GmbH
@@ -77149,6 +77617,7 @@
 # CH  AS264617  GRUPO PANAGLOBAL 15 S.A
 # GB  AS62240   Clouvider
 # GB  AS42831   UK Dedicated Servers Limited
+# RO  AS44679   INVITE Systems SRL
 # MK  AS212645  GLOBALSAT DOOEL
 # DE  AS42366   TerraTransit AG
 # FR  AS29066   velia.net Internetdienste GmbH
@@ -77401,6 +77870,7 @@
 # IT  AS57558   METIS S.R.L.
 # IT  AS57558   METIS S.R.L.
 # DE  AS205899  Khadamat Ertebati Pishkhan Arvin Chenaran Co.LLC
+# US  AS62240   Clouvider
 # US  AS62240   Clouvider
 # US  AS62240   Clouvider
 # US  AS62240   Clouvider
@@ -77864,6 +78334,8 @@
 # NL  AS21859   Zenlayer Inc
 # NL  AS21859   Zenlayer Inc
 # NL  AS21859   Zenlayer Inc
+# NL  AS21859   Zenlayer Inc
+# NL  AS21859   Zenlayer Inc
 # US  AS211680  NSEC - Sistemas Informaticos, S.A.
 # US  AS211680  NSEC - Sistemas Informaticos, S.A.
 # US  AS211680  NSEC - Sistemas Informaticos, S.A.
@@ -78044,6 +78516,7 @@
 # NO  AS56655   Gigahost AS
 # NO  AS56655   Gigahost AS
 # DE  AS197540  netcup GmbH
+# DE  AS197540  netcup GmbH
 # DE  AS199524  G-Core Labs S.A.
 # ES  -         -
 # GB  AS62240   Clouvider
@@ -78061,6 +78534,7 @@
 # NL  AS200651  FlokiNET ehf
 # NL  AS200651  FlokiNET ehf
 # NL  AS200651  FlokiNET ehf
+# DE  AS215590  DpkgSoft International Limited
 # GB  AS210329  Kamatera Inc
 # GB  AS211298  Driftnet Ltd
 # GB  AS211298  Driftnet Ltd
@@ -78863,6 +79337,7 @@
 # AR  AS27747   Telecentro S.A.
 # AR  AS27747   Telecentro S.A.
 # AR  AS27747   Telecentro S.A.
+# AR  AS27747   Telecentro S.A.
 # VE  AS6306    TELEFONICA VENEZOLANA, C.A.
 # CO  AS10299   EMPRESAS MUNICIPALES DE CALI E.I.C.E. E.S.P.
 # CO  AS10299   EMPRESAS MUNICIPALES DE CALI E.I.C.E. E.S.P.
@@ -78930,6 +79405,7 @@
 # CL  AS7418    TELEFÓNICA CHILE S.A.
 # CL  AS7418    TELEFÓNICA CHILE S.A.
 # CL  AS7418    TELEFÓNICA CHILE S.A.
+# CL  AS7418    TELEFÓNICA CHILE S.A.
 # CO  AS10620   Telmex Colombia S.A.
 # CO  AS10620   Telmex Colombia S.A.
 # CO  AS10620   Telmex Colombia S.A.
@@ -78940,6 +79416,7 @@
 # VE  AS8048    CANTV Servicios, Venezuela
 # VE  AS8048    CANTV Servicios, Venezuela
 # MX  AS22884   TOTAL PLAY TELECOMUNICACIONES SA DE CV
+# VE  AS394684  GOLD DATA USA INC
 # CO  AS262186  TV AZTECA SUCURSAL COLOMBIA
 # MX  AS22884   TOTAL PLAY TELECOMUNICACIONES SA DE CV
 # AR  AS52490   COOPERATIVA DE ELECTRICIDAD DE PEDRO LURO
@@ -78984,6 +79461,7 @@
 # AR  AS22927   Telefonica de Argentina
 # AR  AS22927   Telefonica de Argentina
 # AR  AS22927   Telefonica de Argentina
+# AR  AS7303    Telecom Argentina S.A.
 # AR  AS7303    Telecom Argentina S.A.
 # AR  AS7303    Telecom Argentina S.A.
 # AR  AS7303    Telecom Argentina S.A.
@@ -79236,6 +79714,7 @@
 # CL  AS52341   WOM S.A.
 # CL  AS52341   WOM S.A.
 # CL  AS52341   WOM S.A.
+# CL  AS52341   WOM S.A.
 # AR  AS16814   NSS S.A.
 # BR  AS262725  RG SILVEIRA LTDA
 # BR  AS262708  G R Servicos de Comunicacao Multimidia Ltda. ME
@@ -79306,6 +79785,7 @@
 # BR  AS23106   AMERICAN TOWER DO BRASIL-COMUNICAÇÂO MULTIMÍDIA LT
 # BR  AS23106   AMERICAN TOWER DO BRASIL-COMUNICAÇÂO MULTIMÍDIA LT
 # BR  AS23106   AMERICAN TOWER DO BRASIL-COMUNICAÇÂO MULTIMÍDIA LT
+# BR  AS28343   UNIFIQUE TELECOMUNICACOES S/A
 # BR  AS262805  REDE MINAS TELECOM LTDA
 # BR  AS262812  K.H.D. SILVESTRI E CIA LTDA
 # BR  AS262821  PHS INTERNET E SUPRIMENTOS LTDA - ME
@@ -79325,6 +79805,7 @@
 # BR  AS10429   TELEFÔNICA BRASIL S.A
 # BR  AS10429   TELEFÔNICA BRASIL S.A
 # BR  AS10429   TELEFÔNICA BRASIL S.A
+# BR  AS7738    V tal
 # BR  AS7738    V tal
 # BR  AS7738    V tal
 # BR  AS7738    V tal
@@ -79390,6 +79871,7 @@
 # BR  AS7738    V tal
 # US  -         -
 # BR  AS28580   Cilnet Comunicação e Informática S.A.
+# BR  AS53052   MULTIVELOX SERVICOS DE PROVEDOR DE ACESSO A INTERN
 # BR  AS52850   Oxente.net Soluções Tecnológicas Eireli
 # BR  AS267121  ATPlus Telecom
 # BR  AS28343   UNIFIQUE TELECOMUNICACOES S/A
@@ -79496,6 +79978,7 @@
 # MX  AS8151    UNINET
 # MX  AS8151    UNINET
 # MX  AS8151    UNINET
+# MX  -         -
 # MX  AS8151    UNINET
 # MX  AS8151    UNINET
 # MX  AS8151    UNINET
@@ -79608,6 +80091,7 @@
 # MX  AS8151    UNINET
 # MX  AS8151    UNINET
 # MX  AS8151    UNINET
+# MX  AS8151    UNINET
 # MX  AS13999   Mega Cable, S.A. de C.V.
 # MX  AS13999   Mega Cable, S.A. de C.V.
 # MX  AS13999   Mega Cable, S.A. de C.V.
@@ -79641,6 +80125,7 @@
 # RS  AS31042   Serbia BroadBand-Srpske Kablovske mreze d.o.o.
 # GR  AS1241    Forthnet
 # IT  AS3269    Telecom Italia S.p.A.
+# RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
 # ES  AS57269   DIGI SPAIN TELECOM S.L.
 # ES  AS57269   DIGI SPAIN TELECOM S.L.
@@ -79705,6 +80190,7 @@
 # BG  AS34295   Geo BG Net SPLtd.
 # TR  AS49632   Datatelekom Bilgisayar Internet Bilisim Yazilim ve Telekomunikasyon Hizmetleri San ve Dis Tic Ltd Sti
 # FI  AS42708   Glesys AB
+# KZ  AS35104   Jusan Mobile JSC
 # RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
 # HR  AS15994   A1 Hrvatska d.o.o.
@@ -79788,6 +80274,7 @@
 # NL  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
+# GB  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
 # DE  AS14061   DigitalOcean, LLC
@@ -79996,6 +80483,7 @@
 # RU  AS35000   JSC "Severen-Telecom"
 # FR  AS44407   Linkt SAS
 # RU  AS50543   JSC "ER-Telecom Holding"
+# RU  AS31363   JSC "ER-Telecom Holding"
 # RU  AS41843   JSC "ER-Telecom Holding"
 # RU  AS41843   JSC "ER-Telecom Holding"
 # RU  AS39435   JSC "ER-Telecom Holding"
@@ -80046,6 +80534,7 @@
 # IR  AS62048   Avini cultural and Art Institute
 # IR  AS62048   Avini cultural and Art Institute
 # SG  AS38136   Akari Networks
+# AZ  AS28787   Baku Telephone Communication LLC
 # RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
@@ -80072,6 +80561,7 @@
 # BR  AS7738    V tal
 # BR  AS7738    V tal
 # BR  AS28277   VMAX DIGITAL DO BRASIL LTDA
+# BR  AS53006   ALGAR TELECOM S/A
 # BR  AS4230    CLARO S.A.
 # BR  AS10429   TELEFÔNICA BRASIL S.A
 # BR  AS10429   TELEFÔNICA BRASIL S.A
@@ -80268,6 +80758,7 @@
 # MX  AS8151    UNINET
 # MX  AS13999   Mega Cable, S.A. de C.V.
 # MX  AS13999   Mega Cable, S.A. de C.V.
+# MX  AS13999   Mega Cable, S.A. de C.V.
 # MX  AS262916  Mega Cable, S.A. de C.V.
 # MX  AS13999   Mega Cable, S.A. de C.V.
 # MX  AS13999   Mega Cable, S.A. de C.V.
@@ -80300,6 +80791,7 @@
 # MX  AS28548   Cablevisión, S.A. de C.V.
 # MX  AS28548   Cablevisión, S.A. de C.V.
 # MX  AS28548   Cablevisión, S.A. de C.V.
+# MX  AS28548   Cablevisión, S.A. de C.V.
 # MX  -         -
 # MX  AS28548   Cablevisión, S.A. de C.V.
 # MX  AS28548   Cablevisión, S.A. de C.V.
@@ -80308,7 +80800,9 @@
 # MX  AS11888   Television Internacional, S.A. de C.V.
 # MX  AS11888   Television Internacional, S.A. de C.V.
 # MX  AS11888   Television Internacional, S.A. de C.V.
+# MX  AS11888   Television Internacional, S.A. de C.V.
 # MX  AS28509   Cablemas Telecomunicaciones SA de CV
+# MX  AS8151    UNINET
 # MX  AS8151    UNINET
 # MX  AS8151    UNINET
 # MX  AS8151    UNINET
@@ -80529,6 +81023,7 @@
 # CO  AS19429   ETB - Colombia
 # CO  AS19429   ETB - Colombia
 # CO  AS19429   ETB - Colombia
+# CO  AS19429   ETB - Colombia
 # CO  AS13489   UNE EPM TELECOMUNICACIONES S.A.
 # AR  AS7303    Telecom Argentina S.A.
 # AR  AS7303    Telecom Argentina S.A.
@@ -80624,6 +81119,8 @@
 # GT  AS14754   TELECOMUNICACIONES DE GUATEMALA, SOCIEDAD ANONIMA
 # AR  AS19889   Cooperativa Telefonica Del Viso
 # AR  AS20207   Gigared S.A.
+# TT  AS5639    Telecommunication Services of Trinidad and Tobago
+# CO  AS52468   UFINET PANAMA S.A.
 # CO  AS52468   UFINET PANAMA S.A.
 # CO  AS52468   UFINET PANAMA S.A.
 # CO  AS52468   UFINET PANAMA S.A.
@@ -80721,6 +81218,7 @@
 # CR  AS52468   UFINET PANAMA S.A.
 # PA  AS52468   UFINET PANAMA S.A.
 # UY  AS6057    Administracion Nacional de Telecomunicaciones
+# CO  AS3816    COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
 # CO  AS3816    COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
 # CO  AS3816    COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
 # CO  AS3816    COLOMBIA TELECOMUNICACIONES S.A. ESP BIC
@@ -80855,6 +81353,7 @@
 # AR  AS11014   CPS
 # AR  AS52307   CORPICO LTDA
 # AR  AS52308   AGUAS DEL COLORADO SAPEM
+# AR  AS52308   AGUAS DEL COLORADO SAPEM
 # AR  AS52444   Pogliotti & Pogliotti Construcciones S.A.
 # AR  AS52444   Pogliotti & Pogliotti Construcciones S.A.
 # AR  AS52444   Pogliotti & Pogliotti Construcciones S.A.
@@ -80918,6 +81417,8 @@
 # AR  AS52363   Jumpnet Soluciones de Internet S.R.L.
 # AR  AS52363   Jumpnet Soluciones de Internet S.R.L.
 # AR  AS52363   Jumpnet Soluciones de Internet S.R.L.
+# AR  AS52363   Jumpnet Soluciones de Internet S.R.L.
+# AR  AS271926  DEBONA RODOLFO DANIEL (INFORMÁTICA CURUZÚ)
 # MX  AS265535  Wibo SA de CV
 # CR  AS52263   Telecable Economico S.A.
 # AR  AS28075   ARLINK S.A.
@@ -80965,6 +81466,7 @@
 # AR  AS262932  COMPAÑIA DE CIRCUITOS CERRADOS S.A.
 # AR  AS262932  COMPAÑIA DE CIRCUITOS CERRADOS S.A.
 # AR  AS262932  COMPAÑIA DE CIRCUITOS CERRADOS S.A.
+# VE  AS394684  GOLD DATA USA INC
 # CL  AS52368   ZAM LTDA.
 # CL  AS52368   ZAM LTDA.
 # GT  AS52468   UFINET PANAMA S.A.
@@ -80978,6 +81480,7 @@
 # PE  AS12252   America Movil Peru S.A.C.
 # PE  AS12252   America Movil Peru S.A.C.
 # PE  AS12252   America Movil Peru S.A.C.
+# AR  AS27927   Coop. Popular de Elec., Obras y Servicios Pub. de Santa Rosa LTDA
 # AR  AS27927   Coop. Popular de Elec., Obras y Servicios Pub. de Santa Rosa LTDA
 # AR  AS52409   COSEIDI S.A.
 # AR  AS52409   COSEIDI S.A.
@@ -81071,6 +81574,7 @@
 # EC  AS14522   SERVICIOS DE TELECOMUNICACIONES SETEL S.A. (XTRIM EC)
 # CO  AS14080   Telmex Colombia S.A.
 # CO  AS10620   Telmex Colombia S.A.
+# CL  AS22047   VTR BANDA ANCHA S.A.
 # CL  AS22047   VTR BANDA ANCHA S.A.
 # CL  AS22047   VTR BANDA ANCHA S.A.
 # CL  AS22047   VTR BANDA ANCHA S.A.
@@ -81257,7 +81761,9 @@
 # VE  AS8048    CANTV Servicios, Venezuela
 # VE  AS8048    CANTV Servicios, Venezuela
 # VE  AS8048    CANTV Servicios, Venezuela
+# VE  AS8048    CANTV Servicios, Venezuela
 # CL  AS262589  SAMM TECNOLOGIA E TELECOMUNICACOES S.A
+# AR  AS27833   BVNET S.A.
 # PY  AS28103   TECNOLOGIA EN ELECTRONICA E INFORMATICA SOCIEDAD ANONIMA (T.E.I.S.A)
 # EC  AS27757   CORPORACION NACIONAL DE TELECOMUNICACIONES - CNT EP
 # CL  AS18822   Manquehuenet
@@ -81336,6 +81842,7 @@
 # AR  AS22927   Telefonica de Argentina
 # AR  AS22927   Telefonica de Argentina
 # AR  AS22927   Telefonica de Argentina
+# AR  AS22927   Telefonica de Argentina
 # US  AS14670   WHG Hosting Services Ltd
 # IL  AS206446  CLOUD LEASE Ltd
 # CO  AS262186  TV AZTECA SUCURSAL COLOMBIA
@@ -81357,6 +81864,7 @@
 # CL  AS7418    TELEFÓNICA CHILE S.A.
 # CL  AS7418    TELEFÓNICA CHILE S.A.
 # CL  AS7418    TELEFÓNICA CHILE S.A.
+# CL  AS22047   VTR BANDA ANCHA S.A.
 # CL  AS22047   VTR BANDA ANCHA S.A.
 # CL  AS22047   VTR BANDA ANCHA S.A.
 # CL  AS22047   VTR BANDA ANCHA S.A.
@@ -81657,6 +82165,7 @@
 # CA  AS22423   Altima Telecom
 # CA  AS1403    EBOX
 # BO  AS27882   Telefónica Celular de Bolivia S.A.
+# CA  AS5769    Videotron Ltee
 # US  AS36352   HostPapa
 # US  AS36352   HostPapa
 # US  AS36352   HostPapa
@@ -82672,6 +83181,7 @@
 # US  AS199959  GWY IT PTY LTD
 # US  AS199959  GWY IT PTY LTD
 # US  AS199959  GWY IT PTY LTD
+# US  AS199959  GWY IT PTY LTD
 # RU  AS44533   Davydov Vladimir Dmitrievich
 # UA  AS44209   fop_lytsik_vitaliy_yaroslavovich
 # UA  AS201776  Miranda-Media Ltd
@@ -83084,6 +83594,7 @@
 # AL  AS211356  MyTv-Alb SH.P.K.
 # RU  AS9123    JSC TIMEWEB
 # SG  AS47583   Hostinger International Limited
+# RU  AS215307  Movetel LTD
 # AT  AS1853    ACONET
 # GB  AS203363  Kuroit Limited
 # UA  AS6789    CRELCOM LLC
@@ -83652,6 +84163,7 @@
 # UA  AS3255    UARNet-Eksintech
 # UA  AS3255    UARNet-Eksintech
 # UA  AS3255    UARNet-Eksintech
+# UA  AS3255    UARNet-Eksintech
 # UA  AS59497   Buknet LLC
 # UA  AS3255    UARNet-Eksintech
 # UA  -         -
@@ -83932,6 +84444,7 @@
 # PL  AS201814  MEVSPACE sp. z o.o.
 # PL  AS201814  MEVSPACE sp. z o.o.
 # CZ  AS24806   INTERNET CZ, a.s.
+# RU  AS3216    PJSC "Vimpelcom"
 # RU  AS3216    PJSC "Vimpelcom"
 # RU  AS3216    PJSC "Vimpelcom"
 # RU  AS3216    PJSC "Vimpelcom"
@@ -84768,6 +85281,7 @@
 # US  AS63949   Akamai Connected Cloud
 # DE  AS63949   Akamai Connected Cloud
 # AU  AS63949   Akamai Connected Cloud
+# AU  AS63949   Akamai Connected Cloud
 # GB  AS12390   KCOM GROUP LIMITED
 # MD  AS62013   Societatea Comerciala Click-COM SRL
 # AU  AS7545    TPG Telecom Limited
@@ -84805,6 +85319,7 @@
 # RU  AS48282   Hosting technology LTD
 # RU  AS48282   Hosting technology LTD
 # RU  AS48282   Hosting technology LTD
+# PL  AS201814  MEVSPACE sp. z o.o.
 # PL  AS201814  MEVSPACE sp. z o.o.
 # PL  AS201814  MEVSPACE sp. z o.o.
 # PL  AS201814  MEVSPACE sp. z o.o.
@@ -84893,6 +85408,7 @@
 # PT  AS1897    NOS COMUNICACOES, S.A.
 # CM  AS15964   CAMTEL
 # CM  AS15964   CAMTEL
+# NL  AS60223   Netiface
 # UA  AS212617  Lynnyk Olexii
 # UA  AS212617  Lynnyk Olexii
 # UA  AS212617  Lynnyk Olexii
@@ -84937,6 +85453,7 @@
 # UA  AS8192    LIMITED LIABILITY COMPANY "INFOLINK"
 # RU  AS57233   Kompanon LLC.
 # UA  AS59577   LinkCom
+# UA  AS50772   Ukrtranstelecom tc, ltd
 # UA  AS50772   Ukrtranstelecom tc, ltd
 # UA  AS39315   Comcor Service LLC
 # UA  AS39315   Comcor Service LLC
@@ -85799,10 +86316,12 @@
 # RU  AS3216    PJSC "Vimpelcom"
 # RU  AS3216    PJSC "Vimpelcom"
 # NL  AS1136    KPN B.V.
+# PL  AS39716   VIP AGENCJA REKLAMY sp. z o.o
 # FI  AS200444  Glenn Haeger trading as GLH Netsolutions
 # IN  AS199404  WHG Hosting Services Ltd
 # IN  AS199404  WHG Hosting Services Ltd
 # US  AS14670   WHG Hosting Services Ltd
+# AM  AS49800   GNC-Alfa CJSC
 # AM  AS49800   GNC-Alfa CJSC
 # AM  AS49800   GNC-Alfa CJSC
 # DE  AS61157   PlusServer GmbH
@@ -85853,6 +86372,7 @@
 # MA  AS36903   Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
 # MA  AS36903   Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
 # MA  AS36903   Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
+# MA  AS36903   Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
 # MA  AS6713    Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
 # MA  AS6713    Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
 # MA  AS6713    Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
@@ -85885,10 +86405,12 @@
 # TG  AS24691   TogoTelecom, Togo
 # TG  AS24691   TogoTelecom, Togo
 # TG  AS24691   TogoTelecom, Togo
+# TG  AS24691   TogoTelecom, Togo
 # TN  AS37693   OOREDOO TUNISIE SA
 # TN  AS37693   OOREDOO TUNISIE SA
 # TN  AS37693   OOREDOO TUNISIE SA
 # TN  AS37693   OOREDOO TUNISIE SA
+# ET  AS24757   Ethio Telecom
 # ET  AS24757   Ethio Telecom
 # ET  AS24757   Ethio Telecom
 # ET  AS24757   Ethio Telecom
@@ -86039,6 +86561,7 @@
 # TN  AS37693   OOREDOO TUNISIE SA
 # TN  AS37492   Orange Tunisie
 # TN  AS37492   Orange Tunisie
+# TN  AS37492   Orange Tunisie
 # EG  AS8452    TE-AS
 # EG  AS8452    TE-AS
 # EG  AS8452    TE-AS
@@ -86154,6 +86677,8 @@
 # KE  AS37061   Safaricom Limited
 # KE  AS37061   Safaricom Limited
 # KE  AS37061   Safaricom Limited
+# KE  AS37061   Safaricom Limited
+# KE  AS37061   Safaricom Limited
 # GH  AS29614   Ghana Telecommunications Company Limited
 # GH  AS29614   Ghana Telecommunications Company Limited
 # GH  AS29614   Ghana Telecommunications Company Limited
@@ -86181,10 +86706,12 @@
 # US  AS36352   HostPapa
 # US  AS36352   HostPapa
 # US  AS36352   HostPapa
+# US  AS36352   HostPapa
 # CA  AS16276   OVH SAS
 # CA  AS16276   OVH SAS
 # US  AS15191   Western Independent Networks, Inc.
 # CA  -         -
+# US  AS397373  H4Y Technologies LLC
 # IN  AS199404  WHG Hosting Services Ltd
 # IN  AS199404  WHG Hosting Services Ltd
 # US  AS36454   WHG Hosting Services Ltd
@@ -86829,6 +87356,7 @@
 # BE  AS396982  Google LLC
 # BE  AS396982  Google LLC
 # GB  AS16276   OVH SAS
+# US  AS8560    IONOS SE
 # US  AS395336  MacStadium, Inc.
 # AG  AS11139   Cable & Wireless Dominica
 # US  AS53340   VegasNAP, LLC
@@ -87819,6 +88347,7 @@
 # MX  AS8151    UNINET
 # MX  AS8151    UNINET
 # MX  AS28383   Instituto Jalisciense de Tecnologias de la Informacion A.C.
+# MX  AS28383   Instituto Jalisciense de Tecnologias de la Informacion A.C.
 # MX  AS262916  Mega Cable, S.A. de C.V.
 # MX  AS262916  Mega Cable, S.A. de C.V.
 # MX  AS8151    UNINET
@@ -88461,6 +88990,7 @@
 # BD  AS9230    Bangladesh Online Ltd.
 # MO  AS4609    Companhia de Telecomunicacoes de Macau SARL
 # IN  AS17488   Hathway IP Over Cable Internet
+# IN  AS17488   Hathway IP Over Cable Internet
 # IN  AS17465   Cable ISP in India
 # BD  AS136224  City Online Ltd.
 # BD  AS136224  City Online Ltd.
@@ -88629,6 +89159,7 @@
 # NL  AS32475   Internap Holding LLC
 # NL  AS32475   Internap Holding LLC
 # NL  AS32475   Internap Holding LLC
+# CN  AS139220  Sichuan Chuanxn IDC
 # CN  AS58519   Cloud Computing Corporation
 # CN  AS139220  Sichuan Chuanxn IDC
 # CN  AS58519   Cloud Computing Corporation
@@ -88729,6 +89260,7 @@
 # IN  AS23872   delDSL Internet Pvt. Ltd.
 # BD  AS45588   Bangladesh Telecommunications Company Limited (BTCL), Nationwide PSTN Operator and Data and Internet Service Provider.
 # TH  AS23969   TOT Public Company Limited
+# VN  AS7552    Viettel Group
 # LK  AS9329    Sri Lanka Telecom Internet
 # IN  AS17426   Primesoftex Ltd
 # MY  AS9930    TTNET-MY
@@ -88833,6 +89365,7 @@
 # CN  AS4811    China Telecom (Group)
 # ID  AS24527   PT Hanastar dakara
 # PH  AS18233   Philippine Telegraph and Telephone Corporation,
+# US  AS22612   Namecheap, Inc.
 # US  AS22612   Namecheap, Inc.
 # PK  AS141421  MUX BROADBAND (PRIVATE) LIMITED
 # PK  AS17539   NetSol Connect
@@ -89568,6 +90101,7 @@
 # US  AS963     N963 PTE. LTD.
 # AU  AS14593   Space Exploration Technologies Corporation
 # CA  AS852     TELUS Communications Inc.
+# CA  AS852     TELUS Communications Inc.
 # MX  AS28458   IENTC S DE RL DE CV
 # MX  AS28458   IENTC S DE RL DE CV
 # MX  AS28458   IENTC S DE RL DE CV
@@ -89982,6 +90516,7 @@
 # FR  AS51167   Contabo GmbH
 # FR  AS51167   Contabo GmbH
 # FR  AS51167   Contabo GmbH
+# US  AS931     Hyonix
 # US  -         -
 # JM  AS30689   FLOW
 # JM  AS30689   FLOW
@@ -89991,6 +90526,7 @@
 # CA  AS852     TELUS Communications Inc.
 # CA  AS852     TELUS Communications Inc.
 # US  AS14051   Fidium
+# US  AS40676   Psychz Networks
 # US  AS40676   Psychz Networks
 # US  -         -
 # US  -         -
@@ -90011,6 +90547,7 @@
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS20473   The Constant Company, LLC
+# US  AS27589   MOJOHOST
 # ES  AS20473   The Constant Company, LLC
 # US  AS40676   Psychz Networks
 # CA  AS11260   EastLink
@@ -90048,6 +90585,7 @@
 # US  AS19108   Optimum
 # US  AS19108   Optimum
 # AU  AS14061   DigitalOcean, LLC
+# NL  AS14061   DigitalOcean, LLC
 # NL  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
 # US  AS14061   DigitalOcean, LLC
@@ -90226,10 +90764,12 @@
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
 # SG  AS14061   DigitalOcean, LLC
+# SG  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
 # GB  AS14061   DigitalOcean, LLC
 # US  AS26241   3z.net
+# US  -         -
 # US  -         -
 # US  -         -
 # US  -         -
@@ -90350,6 +90890,7 @@
 # TW  AS4780    Digital United Inc.
 # TW  AS3462    Data Communication Business Group
 # TW  AS3462    Data Communication Business Group
+# ID  AS138096  PT INFORMASI NUSANTARA TEKNOLOGI
 # ID  AS58495   PT Parsaoran Global Datatrans
 # ID  AS152059  CV Brawijaya Giga Network
 # ID  AS152059  CV Brawijaya Giga Network
@@ -90463,6 +91004,7 @@
 # TW  AS3462    Data Communication Business Group
 # TW  AS3462    Data Communication Business Group
 # MY  AS9930    TTNET-MY
+# KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
@@ -91056,6 +91598,7 @@
 # KZ  AS15736   "Mobile Business Solutions" MBS LLP
 # JO  AS9038    Batelco Jordan
 # JO  AS9038    Batelco Jordan
+# NL  AS216071  SERVERS TECH FZCO
 # RU  AS24699   PJSC Rostelecom
 # IQ  AS39216   AL-SARD FIBER Co. for Internet Fiber and Optical Cable Services /Ltd.
 # IQ  AS39216   AL-SARD FIBER Co. for Internet Fiber and Optical Cable Services /Ltd.
@@ -91091,6 +91634,7 @@
 # RS  AS8400    TELEKOM SRBIJA a.d.
 # RS  AS8400    TELEKOM SRBIJA a.d.
 # MA  AS6713    Office National des Postes et Telecommunications ONPT (Maroc Telecom) / IAM
+# RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
 # RU  AS12389   PJSC Rostelecom
 # DE  AS8560    IONOS SE
@@ -91275,6 +91819,7 @@
 # GB  AS63949   Akamai Connected Cloud
 # RO  AS202779  EVOBITS Information Technology SRL
 # UA  AS56797   FOP Ruban Nataliya
+# UA  AS3255    UARNet-Eksintech
 # UA  AS42014   Chumachenko Dmytro Stepanovych
 # UA  AS42014   Chumachenko Dmytro Stepanovych
 # UA  AS42014   Chumachenko Dmytro Stepanovych
@@ -91327,6 +91872,8 @@
 # NL  AS15435   DELTA Fiber Nederland B.V.
 # JO  AS8376    Jordan Data Communications Company LLC
 # RU  AS25592   NETIS Telecom LLC
+# NL  -         -
+# NL  -         -
 # NL  -         -
 # NL  -         -
 # NL  -         -
@@ -92763,6 +93310,12 @@
 # US  AS6181    Cincinnati Bell Telephone Company LLC
 # US  AS398101  GoDaddy.com, LLC
 # US  AS398101  GoDaddy.com, LLC
+# CL  AS61138   Zappie Host
+# US  AS206092  F.N.S. HOLDINGS LIMITED
+# US  AS206092  F.N.S. HOLDINGS LIMITED
+# US  AS206092  F.N.S. HOLDINGS LIMITED
+# US  AS206092  F.N.S. HOLDINGS LIMITED
+# US  AS206092  F.N.S. HOLDINGS LIMITED
 # US  AS206092  F.N.S. HOLDINGS LIMITED
 # US  AS206092  F.N.S. HOLDINGS LIMITED
 # US  AS206092  F.N.S. HOLDINGS LIMITED
@@ -93442,12 +93995,14 @@
 # US  AS11320   LightEdge Solutions
 # US  AS11320   LightEdge Solutions
 # US  AS18859   GVEC.net, LLC
+# US  AS3450    University of Tennessee
 # US  AS13693   Vexus Fiber
 # US  AS20081   NET2ATLANTA.COM LLC
 # US  AS20081   NET2ATLANTA.COM LLC
 # US  -         -
 # US  -         -
 # HK  AS45753   Netsec Limited
+# CA  AS7311    Frontier Networks Inc
 # CA  AS7311    Frontier Networks Inc
 # CA  AS7311    Frontier Networks Inc
 # CA  AS7311    Frontier Networks Inc
@@ -93961,6 +94516,7 @@
 # US  AS397361  Poka Lambro Telephone Cooperative, Inc.
 # CA  AS11342   Pathway Communications
 # US  AS36443   Aunalytics, Inc
+# CA  AS14007   Skyway West
 # US  AS20412   Clarity Telecom LLC
 # RU  AS8359    MTS PJSC
 # RU  AS12389   PJSC Rostelecom
@@ -94018,6 +94574,7 @@
 # MD  AS1547    INTERDNESTRKOM, Sovmestnoe Zakrytoe Aktsionernoe Obshchestvo
 # MD  AS1547    INTERDNESTRKOM, Sovmestnoe Zakrytoe Aktsionernoe Obshchestvo
 # MD  AS1547    INTERDNESTRKOM, Sovmestnoe Zakrytoe Aktsionernoe Obshchestvo
+# AL  AS29238   Nisatel LTD
 # AL  AS29238   Nisatel LTD
 # NL  AS43366   OSSO B.V.
 # RU  AS28775   OOO TRANSTELECOM
@@ -94199,6 +94756,7 @@
 # US  AS40021   Contabo Inc.
 # US  AS40021   Contabo Inc.
 # RU  AS39264   "Region Svyaz Konsalt" LLC
+# DE  AS15830   Equinix (EMEA) Acquisition Enterprises B.V.
 # PL  AS5617    Orange Polska Spolka Akcyjna
 # PL  AS5617    Orange Polska Spolka Akcyjna
 # PL  AS5617    Orange Polska Spolka Akcyjna
@@ -94270,10 +94828,12 @@
 # AM  AS207810  "Virus Net" LLC
 # AM  AS207810  "Virus Net" LLC
 # AM  AS207810  "Virus Net" LLC
+# AM  AS210147  ISP SUPPORT LLC
 # AM  AS210147  ISP SUPPORT LLC
 # AM  AS198265  I-NET LLC
 # AM  AS206783  HAYKAZ GHANDILYAN ANDRANIKI Private Entrepreneur
 # AM  AS210147  ISP SUPPORT LLC
+# FR  AS210743  Babbar SAS
 # FR  AS210743  Babbar SAS
 # FR  AS210743  Babbar SAS
 # FR  AS210743  Babbar SAS
@@ -94414,6 +94974,7 @@
 # GB  AS8560    IONOS SE
 # GB  AS8560    IONOS SE
 # GB  AS8560    IONOS SE
+# GB  AS8560    IONOS SE
 # DE  AS8560    IONOS SE
 # DE  AS8560    IONOS SE
 # ES  AS8560    IONOS SE
@@ -94421,6 +94982,7 @@
 # ES  AS8560    IONOS SE
 # ES  AS8560    IONOS SE
 # ES  AS8560    IONOS SE
+# DE  AS8560    IONOS SE
 # DE  AS8560    IONOS SE
 # DE  AS8560    IONOS SE
 # DE  AS8560    IONOS SE
@@ -94824,6 +95386,7 @@
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
 # CN  AS56041   China Mobile communications corporation
+# CN  AS56041   China Mobile communications corporation
 # CN  AS56048   China Mobile Communicaitons Corporation
 # CN  AS56046   China Mobile communications corporation
 # CN  AS9808    China Mobile Communications Group Co., Ltd.
@@ -94996,6 +95559,8 @@
 # KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
+# KR  AS4766    Korea Telecom
+# TW  AS3462    Data Communication Business Group
 # TW  AS3462    Data Communication Business Group
 # TW  AS3462    Data Communication Business Group
 # TW  AS3462    Data Communication Business Group
@@ -95058,6 +95623,7 @@
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
 # CN  AS4134    CHINANET-BACKBONE
+# CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS4837    CHINA UNICOM China169 Backbone
 # CN  AS138421  China Unicom
 # CN  AS4837    CHINA UNICOM China169 Backbone
@@ -95382,6 +95948,7 @@
 # VN  AS7602    Sai gon Postel Corporation
 # KR  AS9318    SK Broadband Co Ltd
 # KR  AS9318    SK Broadband Co Ltd
+# KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
 # KR  AS4766    Korea Telecom
@@ -95920,6 +96487,7 @@
 2001:4490:4909:6831:447c:7885:6633:511b
 2001:4490:4e91:f7d6:6c96:6ea7:150d:bc5c
 2001:470:1:fb5:867f:a020:47c7:e9ef
+2001:4c4d:42e1:9200:4b2f:375d:4d41:8848
 2001:4c4d:42e1:9200:9f10:6653:53cf:688b
 2001:4c4d:42e1:9200:dc0b:8316:111f:9e03
 2001:c38:2000:184:20c:29ff:fe4a:a564
@@ -95944,7 +96512,9 @@
 2003:d2:3746:9500:1075:669b:b77e:9480
 2003:d2:3746:9500:a01d:da25:e370:c030
 2003:d2:3746:9500:fcdd:9a22:6cd4:797a
+2400:6180:0:d2:0:3:6247:0
 2400:6180:100:d0:0:1:5157:4001
+2400:8907::2000:d8ff:fea2:bb26
 2400:adc5:4a8:eb00:994a:90ce:6e4:694f
 2400:adc7:937:dd00:54a0:123f:7de4:8ccb
 2400:adc7:937:dd00:9810:884a:ef67:7064
@@ -95953,7 +96523,6 @@
 2400:cb00:64:1000:e3aa:c428:2d10:e9c7
 2400:cb00:729:1000:3284:2bb:3ac0:39e7
 2400:cb00:729:1000:d48b:b6ef:64ce:54a2
-2401:1fe0::5a4
 2401:4900:1c1b:469d:1599:228e:65c8:8230
 2401:4900:1c1b:469d:569:de15:976b:1800
 2401:4900:1c5f:6b47:b8a4:81c4:376d:42fe
@@ -95968,7 +96537,6 @@
 2401:4900:8830:1add:49ce:cbf3:8d44:408d
 2401:4900:88c4:28f8:2dbf:a136:28fc:54e
 2401:4900:88f8:4298:bd0c:c0eb:438c:9c8e
-2401:4900:88f8:4298:e821:8843:fabe:35d2
 2401:4900:8951:f5db:3c19:5a9d:7782:3256
 2401:4900:8f52:1c51:dca9:cb25:3249:3625
 2401:4900:8f52:d112:a9d0:3daf:7433:95db
@@ -96018,8 +96586,8 @@
 2405:201:6037:c008:90e2:8256:5312:43b6
 2405:201:6040:3003:40eb:4518:e856:94a7
 2405:201:6040:3003:9198:51ae:c2e0:7e11
+2405:201:681c:c805:d93:6f14:e078:79e0
 2405:201:8002:c91b:907e:1852:d961:bc8b
-2405:201:8002:c91b:c1c:c66e:b955:7c62
 2405:201:a405:2a67:ed7f:cd0:56e5:9a70
 2405:201:ac06:31f8:11ac:af48:9dd9:29e8
 2405:201:ac06:31f8:4d68:1158:343c:dba9
@@ -96053,22 +96621,22 @@
 2600:3c00::2000:46ff:fec9:d431
 2600:3c00::2000:f8ff:fe9b:310f
 2600:3c01::2000:6fff:fe63:8ce4
+2600:3c02::2000:64ff:fef2:2ae5
+2600:3c02::2000:b7ff:fe42:bc43
 2600:3c02::2000:beff:fe8a:be50
 2600:3c02::2000:ff:feeb:f92a
 2600:3c03::2000:1ff:fea7:ad38
 2600:3c03::2000:3dff:fe9a:3a74
+2600:3c03::2000:47ff:feef:4405
 2600:3c03::2000:c9ff:fe13:80c7
+2600:3c03::2000:cbff:fe6a:e2c4
 2602:80d:1006::84
 2602:80d:1007::db
 2602:80d:1008::b1
 2602:80d:1008::be
 2602:80d:1008::c9
-2602:80d:1008::cc
 2602:80d:1008::d6
-2602:80d:1008::e7
-2602:80d:1008::e9
 2602:80d:1008::ee
-2602:80d:1008::f6
 2602:f6fc:40:1d01:7f44::50
 2602:f873:11:608:0:1:abf4:25f2
 2603:1026:c01:843::5
@@ -96078,6 +96646,7 @@
 2604:a880:2:d1:0:1:e25f:1001
 2604:a880:2:d1:0:1:e2e3:1
 2604:a880:2:d1:0:1:e2e6:f001
+2604:a880:2:d1:0:1:e2e8:9001
 2604:a880:2:d1:0:1:e2f5:b001
 2604:a880:2:d1:0:1:e2fb:2001
 2604:a880:2:d1:0:1:eed1:4001
@@ -96089,8 +96658,12 @@
 2604:a880:400:d1:0:5:7dae:b001
 2604:a880:400:d1:0:5:7db2:d001
 2604:a880:400:d1:0:5:7dbb:4001
+2604:a880:400:d1:0:5:7e4c:4001
+2604:a880:400:d1:0:5:7e51:b001
 2604:a880:400:d1:0:5:8cb9:3001
+2604:a880:400:d1:0:5:8cbb:8001
 2604:a880:400:d1:0:5:8d0c:8001
+2604:a880:400:d1:0:5:8d0d:1001
 2604:a880:400:d1:0:5:8d12:b001
 2604:a880:400:d1:0:5:8e9e:2001
 2604:a880:400:d1:0:5:9046:c001
@@ -96108,6 +96681,7 @@
 2604:a880:cad:d0:0:1:d5f9:1
 2604:a880:cad:d0:0:1:ded3:b001
 2604:a880:cad:d0:0:1:ded3:d001
+2605:59c0:1f0f:6008:a1d8:88a9:45a:f2a6
 2605:59c0:1f0f:6008:d5cd:bfe2:a895:8ba7
 2605:59c0:1f64:1610:2d56:5e84:2b45:4414
 2605:59c0:1f64:1610:513d:1323:781e:70d0
@@ -96116,7 +96690,9 @@
 2605:59c0:1f64:1610:7cc2:8efb:2915:504d
 2605:59ca:8660:3b08:7973:3c31:c0b7:9be3
 2607:5300:205:200::6711
+2607:f8b0:4864:38::3
 2607:fea8:fc01:65ad:4d54:be6c:6cf1:af5e
+2607:ff10:0:1770::1027
 2610:150:8000:59::a39f:3161
 2620:24:c040:4:7b5:6e39:608c:528
 2620:24:c040:4:7d49:d6f4:4690:9921
@@ -96127,16 +96703,17 @@
 2800:200:f2f8:5fb:2820:c637:8f71:69e
 2800:200:f2f8:5fb:28a1:7260:2c50:1407
 2800:200:f2f8:5fb:65d1:18d7:615c:3209
-2800:200:f2f8:5fb:7128:878:bdb4:e0d0
 2800:200:f2f8:5fb:8141:4346:adca:3f1b
 2800:200:f2f8:5fb:957f:7007:4661:c9a8
 2800:200:f2f8:5fb:dc8b:5720:cfce:c35d
 2800:200:ffa0:476:5144:30ed:f235:6f18
 2800:200:ffa0:476:c581:6967:9d15:b816
+2800:200:ffa0:476:c60:fb:eda9:ca17
 2800:cd0:4240:3f00:385d:d29e:55ac:f0eb
 2800:cd0:5e89:9600:93f:7873:d707:d7e4
 2800:cd0:5e89:9600:9dcb:cd87:b16f:4943
 2800:cd0:5e89:9600:c1a3:61ca:42a8:19d7
+2803:4600:1110:1cd5:bdf6:db37:4a5c:6a4b
 2804:14d:809b:84a6:8843:1533:803d:985a
 2804:14d:809b:84a6:dc99:2453:1280:deb9
 2a00:1110:23a:5594:2de8:c14b:4d08:9e51
@@ -96154,7 +96731,6 @@
 2a01:4020:1:1:103::781
 2a01:4020:2:b:101::168
 2a01:4020:2:b:101::210
-2a01:4020:2:b:101::36c
 2a01:4020:2:b:101::37b
 2a01:4020:2:b:101::3ca
 2a01:4020:2:b:101::e1
@@ -96174,7 +96750,6 @@
 2a01:4020:31:0:101::15b
 2a01:4020:31:0:101::51e
 2a01:4020:31:0:101::6bc
-2a01:4020:31:0:101::7c0
 2a01:4020:31:0:102::10d
 2a01:4020:31:0:102::438
 2a01:4020:31:0:102::4f
@@ -96182,7 +96757,9 @@
 2a01:599:a0a:da35:6c90:31f5:e304:b145
 2a01:7e00::2000:dbff:fe34:d92
 2a01:8740:1:12a1::8ab4
+2a01:e940:0:441::2
 2a01:e943:0:33d::2
+2a01:e943:0:33e::2
 2a02:4780:63:f1f8::1
 2a02:c207:2282:1502::1
 2a02:c207:2314:6475::1
@@ -96214,7 +96791,9 @@
 2a03:b0c0:1:e0:0:2:1200:7001
 2a03:b0c0:1:e0:0:2:795:f001
 2a03:b0c0:1:e0:0:2:797:b001
+2a03:b0c0:3:f0:0:3:54dd:c000
 2a03:b0c0:3:f0:0:3:5e8f:b000
+2a03:b0c0:3:f0:0:3:5e90:7000
 2a04:9dc0:18:9002:561:ae57:7f5b:64ca
 2a05:d018:10c1:2000:411d:6d28:5f5a:de8a
 2a05:f480:2c00:1ed1:db15:ea3a:e709:ebc3
@@ -96248,6 +96827,7 @@
 2c0f:eb58:68b:fc00:f5c4:234f:3371:9ffc
 2c0f:ef58:151e:6500:11d9:b5eb:39d8:1639
 2c0f:ef58:151e:6500:15c7:b12f:23b9:dfe0
+2c0f:ef58:151e:6500:a1a3:7dbe:8673:75e7
 2c0f:ef58:151e:6500:dc31:2b6c:1990:d0e9
 2c0f:fe38:221d:4c03:89ac:348f:7a50:df0b
 2c0f:fe38:2407:ef97:5c93:6bd6:db27:53dc
@@ -96311,7 +96891,7 @@
 #  USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
 #
 #
-# Rev 8038
+# Rev 8041
 # Abuse.ch C&C List
 # Feodo
 # Palevo
@@ -115321,9 +115901,16 @@
 
 ; Provider: Q-Feeds
 ; Source: https://api.qfeeds.com/api?feed_type=malware_ip&ipv6=only&api_token=
+2401:1fe0::5a4
+2602:80d:1008::cc
+2602:80d:1008::e9
+2602:80d:1008::f6
+2800:200:f2f8:5fb:7128:878:bdb4:e0d0
+2a01:4020:31:0:101::7c0
 2a0d:5940:140:12f8::2
 2605:6f02:2000:56::db98:a9a7
 2401:4900:88f8:4298:a5ae:1207:aa33:50e4
+2401:4900:88f8:4298:e821:8843:fabe:35d2
 2800:200:f2f8:5fb:494f:c1f2:f94c:aef5
 2800:200:f2f8:5fb:c978:58fa:c3dd:7860
 2a03:2880:f34b:1a7:face:b00c:0:619b
@@ -115401,49 +115988,17 @@
 2404:3100:105a:e0cc:41c8:b48d:2a27:5ce1
 2404:3100:105a:e0cc:847d:67e3:5946:6c36
 2409:40c4:2006:821b:7d60:f848:3ea8:99f6
-2a01:4020:2:b:102::608
 2a09:bac5:3b2f:eaa::176:92
 2a09:bac5:3fdb:eaa::176:92
 2400:adc7:937:dd00:4029:620e:2202:5637
 2400:adc7:937:dd00:8c3f:45d0:3a8a:6b3d
 2400:adc7:937:dd00:d84:1d9f:e6d:1b8
 2a03:2880:f00f:d3:face:b00c:0:619d
-2a03:2880:f332:1a7:face:b00c:0:619b
 2a03:2880:f348:1a9:face:b00c:0:619d
 2a09:54c6:c9::a
-2001:448a:50a0:7b31:d414:b25f:6ecf:aa12
-2400:8d60:2::1:65f0:3c85
-2401:9620:205:cbca:3094:941c:56b0:4f97
-2401:ba80:a38e:a663:394f:3a30:14b5:bfbf
-2401:ba80:a38e:a663:c596:c730:3305:5765
-2404:c0:2810::b2c:d099
-2620:24:c040:4:b080:64d2:131:ef74
-2a01:4020:2:b:101::614
-2a01:4020:2:b:102::1e
 2a11:6100:0:110:be24:11ff:fe3c:fd6
 2a11:6100:0:110:be24:11ff:fee6:8ae7
-2001:4490:4e91:9f90:8535:49f4:571a:9534
-2401:4900:1c94:13c2:4972:1291:9b2e:3f0d
-2401:4900:1f31:89bb:39bd:887a:2efb:e381
-2401:4900:1f31:89bb:b41a:5d24:5889:8d46
-2401:4900:8f5c:d4fb:28df:ad3f:2fb5:95ae
-2401:9620:205:cf49:79a8:c43e:e0c2:39a8
-2405:201:6040:3003:d885:7515:233a:c6ae
-2409:4090:3060:6201:555e:b856:2b94:80b2
-2605:a140:2354:6533::1
-2a01:4020:2:b:102::2c
-2a01:4020:2:b:102::324
-2a01:4020:2:b:102::61e
-2a01:4020:2:b:103::2c
-2a01:4020:2:b:103::324
-2a01:4020:2:b:103::61e
-2a03:2880:f019:1d6:face:b00c:0:619c
-2a03:2880:f362:1a6:face:b00c:0:6198
-2a09:bac5:3b2d:eaa::176:b3
 2401:4900:8f51:4820:40b3:5fa:fad0:650d
-2401:9620:205:d1a9:a903:51d7:f6c7:daf4
-2401:9620:205:d67d:d1e7:fb9d:db45:d2b4
-2a09:bac5:3fdb:eaa::176:b3
 2001:df0:b240:35d3::1
 2a02:2455:85f0:5800:be24:11ff:fe38:ddf
 2620:24:c040:4:967:ff60:a7e:d855
@@ -115505,8 +116060,9 @@
 2a06:4884:d000::fd
 2600:3c00::2000:dcff:fee8:b4dd
 2a0f:e586:18dc:2c00::1
+2604:a880:2:d1:0:1:e2f9:2001
+2604:a880:400:d1:0:5:7e48:e001
 2a00:f48:1000:0:5054:ff:fe4d:6fdb
-2a01:96e0:0:545:1::754
 2607:9d00:2000:56::6b62:82
 2a11:6100:0:11b5::
 2603:c021:400f:20be:0:5050:6c3f:481d
@@ -115998,7 +116554,6 @@
 2a10:3c0:100:0:1:2:0:5
 2604:a880:cad:d0::db0:b001
 2a06:4884:d000::dd
-2602:fc24:14:9::a
 2a06:4882:d000::fa
 2001:b011:4006:d615::b
 2a0e:bfc7::b6b5:2fff:fe6a:84bc
