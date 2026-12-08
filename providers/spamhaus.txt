@@ -2132,8 +2132,6 @@
 # RIR: lacnic
 # SBL: SBL699954
 # RIR: lacnic
-# SBL: SBL692717
-# RIR: ripencc
 # SBL: SBL698157
 # RIR: arin
 # SBL: SBL212979
@@ -3517,9 +3515,9 @@
 # SBL: SBL212803
 # RIR: apnic
 # type: metadata
-# timestamp: 1796653604
-# size: 107242
-# records: 1758
+# timestamp: 1796745404
+# size: 107179
+# records: 1757
 # copyright: (c) 2026 The Spamhaus Project SLU
 # terms: https://www.spamhaus.org/drop/terms/
 1.10.16.0/20
@@ -4587,7 +4585,6 @@
 190.168.192.0/18
 190.185.108.0/22
 190.196.253.0/24
-191.101.31.0/24
 192.5.56.0/24
 192.5.103.0/24
 192.34.90.0/24
@@ -5316,6 +5313,7 @@
 # RIR: ripencc
 # SBL: SBL675589
 # RIR: ripencc
+# SBL: SBL701695
 # SBL: SBL675591
 # RIR: ripencc
 # SBL: SBL694560
@@ -5463,9 +5461,9 @@
 # SBL: SBL688015
 # RIR: ripencc
 # type: metadata
-# timestamp: 1796396204
-# size: 5676
-# records: 90
+# timestamp: 1796720204
+# size: 5737
+# records: 91
 # copyright: (c) 2026 The Spamhaus Project SLU
 # terms: https://www.spamhaus.org/drop/terms/
 2001:678:254::/48
@@ -5485,6 +5483,7 @@
 2001:678:11b8::/48
 2001:67c:508::/48
 2001:67c:f38::/48
+2001:67c:2640::/48
 2001:67c:2dbc::/48
 2001:43f8:a21::/48
 2401:1760::/48
