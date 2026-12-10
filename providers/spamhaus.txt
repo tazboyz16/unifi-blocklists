@@ -1392,6 +1392,8 @@
 # RIR: apnic
 # SBL: SBL655995
 # RIR: apnic
+# SBL: SBL657515
+# RIR: apnic
 # SBL: SBL673941
 # RIR: apnic
 # SBL: SBL641953
@@ -3513,9 +3515,9 @@
 # SBL: SBL212803
 # RIR: apnic
 # type: metadata
-# timestamp: 1796828204
-# size: 107118
-# records: 1756
+# timestamp: 1796916404
+# size: 107180
+# records: 1757
 # copyright: (c) 2026 The Spamhaus Project SLU
 # terms: https://www.spamhaus.org/drop/terms/
 1.10.16.0/20
@@ -4213,6 +4215,7 @@
 120.130.128.0/18
 120.233.59.0/24
 121.14.35.0/24
+121.127.224.0/19
 121.127.233.0/24
 121.234.236.0/24
 122.0.196.0/22
