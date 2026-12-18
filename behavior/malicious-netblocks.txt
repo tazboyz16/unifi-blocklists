@@ -49,7 +49,9 @@
 # SBL: SBL699034
 # RIR: ripencc
 # SBL: SBL701845
+# RIR: ripencc
 # SBL: SBL701846
+# RIR: ripencc
 # SBL: SBL657011
 # RIR: apnic
 # SBL: SBL656501
@@ -139,6 +141,7 @@
 # SBL: SBL699585
 # RIR: ripencc
 # SBL: SBL701792
+# RIR: ripencc
 # SBL: SBL694577
 # RIR: ripencc
 # SBL: SBL700870
@@ -430,7 +433,9 @@
 # SBL: SBL701300
 # RIR: afrinic
 # SBL: SBL701862
+# RIR: afrinic
 # SBL: SBL701863
+# RIR: afrinic
 # SBL: SBL701571
 # RIR: afrinic
 # SBL: SBL698397
@@ -658,6 +663,7 @@
 # SBL: SBL619050
 # RIR: ripencc
 # SBL: SBL701838
+# RIR: ripencc
 # SBL: SBL635066
 # RIR: ripencc
 # SBL: SBL697754
@@ -1633,6 +1639,7 @@
 # SBL: SBL699775
 # RIR: arin
 # SBL: SBL701864
+# RIR: afrinic
 # SBL: SBL639393
 # RIR: afrinic
 # SBL: SBL637315
@@ -2050,6 +2057,7 @@
 # SBL: SBL700882
 # RIR: ripencc
 # SBL: SBL701861
+# RIR: ripencc
 # SBL: SBL635928
 # RIR: ripencc
 # SBL: SBL448554
@@ -2349,6 +2357,7 @@
 # SBL: SBL493702
 # RIR: ripencc
 # SBL: SBL701839
+# RIR: ripencc
 # SBL: SBL682240
 # RIR: ripencc
 # SBL: SBL689982
@@ -3518,8 +3527,8 @@
 # SBL: SBL212803
 # RIR: apnic
 # type: metadata
-# timestamp: 1797541004
-# size: 107503
+# timestamp: 1797596804
+# size: 107548
 # records: 1763
 # copyright: (c) 2026 The Spamhaus Project SLU
 # terms: https://www.spamhaus.org/drop/terms/
@@ -5471,7 +5480,7 @@
 # SBL: SBL688015
 # RIR: ripencc
 # type: metadata
-# timestamp: 1797506804
+# timestamp: 1797596804
 # size: 5738
 # records: 91
 # copyright: (c) 2026 The Spamhaus Project SLU
