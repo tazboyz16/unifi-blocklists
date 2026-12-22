@@ -6,6 +6,10 @@
 # RIR: apnic
 # SBL: SBL286275
 # RIR: apnic
+# SBL: SBL698389
+# RIR: ripencc
+# SBL: SBL698390
+# RIR: ripencc
 # SBL: SBL699649
 # RIR: ripencc
 # SBL: SBL459831
@@ -143,6 +147,8 @@
 # SBL: SBL700870
 # RIR: ripencc
 # SBL: SBL701038
+# RIR: ripencc
+# SBL: SBL698391
 # RIR: ripencc
 # SBL: SBL680605
 # RIR: ripencc
@@ -358,8 +364,6 @@
 # RIR: ripencc
 # SBL: SBL692432
 # RIR: ripencc
-# SBL: SBL639581
-# RIR: ripencc
 # SBL: SBL645086
 # RIR: apnic
 # SBL: SBL679273
@@ -433,6 +437,9 @@
 # SBL: SBL701571
 # RIR: afrinic
 # SBL: SBL701908
+# RIR: afrinic
+# SBL: SBL698397
+# RIR: afrinic
 # SBL: SBL701273
 # RIR: lacnic
 # SBL: SBL681084
@@ -456,7 +463,9 @@
 # SBL: SBL286276
 # RIR: apnic
 # SBL: SBL701890
+# RIR: apnic
 # SBL: SBL701889
+# RIR: apnic
 # SBL: SBL688338
 # RIR: ripencc
 # SBL: SBL679050
@@ -718,6 +727,7 @@
 # SBL: SBL647008
 # RIR: ripencc
 # SBL: SBL701896
+# RIR: ripencc
 # SBL: SBL699922
 # RIR: ripencc
 # SBL: SBL683025
@@ -827,6 +837,7 @@
 # SBL: SBL687512
 # RIR: ripencc
 # SBL: SBL701914
+# RIR: ripencc
 # SBL: SBL680201
 # RIR: ripencc
 # SBL: SBL615768
@@ -928,6 +939,7 @@
 # SBL: SBL700875
 # RIR: ripencc
 # SBL: SBL701887
+# RIR: ripencc
 # SBL: SBL701619
 # RIR: ripencc
 # SBL: SBL700951
@@ -1097,8 +1109,7 @@
 # SBL: SBL677719
 # RIR: ripencc
 # SBL: SBL701915
-# SBL: SBL399514
-# RIR: apnic
+# RIR: ripencc
 # SBL: SBL381634
 # RIR: apnic
 # SBL: SBL677736
@@ -1126,6 +1137,8 @@
 # SBL: SBL677721
 # RIR: apnic
 # SBL: SBL677720
+# RIR: apnic
+# SBL: SBL698395
 # RIR: apnic
 # SBL: SBL698602
 # RIR: apnic
@@ -1182,7 +1195,9 @@
 # SBL: SBL677741
 # RIR: ripencc
 # SBL: SBL701891
+# RIR: apnic
 # SBL: SBL701886
+# RIR: ripencc
 # SBL: SBL675896
 # RIR: apnic
 # SBL: SBL220050
@@ -1194,6 +1209,8 @@
 # SBL: SBL675895
 # RIR: apnic
 # SBL: SBL246664
+# RIR: apnic
+# SBL: SBL698396
 # RIR: apnic
 # SBL: SBL230279
 # RIR: apnic
@@ -2371,8 +2388,6 @@
 # RIR: ripencc
 # SBL: SBL679674
 # RIR: ripencc
-# SBL: SBL689981
-# RIR: ripencc
 # SBL: SBL700955
 # RIR: ripencc
 # SBL: SBL700956
@@ -3524,14 +3539,16 @@
 # SBL: SBL212803
 # RIR: apnic
 # type: metadata
-# timestamp: 1797863204
-# size: 107704
-# records: 1766
+# timestamp: 1797953204
+# size: 107919
+# records: 1769
 # copyright: (c) 2026 The Spamhaus Project SLU
 # terms: https://www.spamhaus.org/drop/terms/
 1.10.16.0/20
 1.19.0.0/16
 1.32.128.0/18
+2.26.75.0/24
+2.27.5.0/24
 2.27.62.0/24
 2.56.192.0/22
 2.57.122.0/24
@@ -3601,6 +3618,7 @@
 31.57.184.0/24
 31.57.185.0/24
 31.59.163.0/24
+31.76.32.0/24
 31.129.49.0/24
 31.217.252.0/24
 31.222.236.0/24
@@ -3708,7 +3726,6 @@
 45.125.66.0/24
 45.129.187.0/24
 45.133.73.0/24
-45.133.246.0/24
 45.135.48.0/22
 45.135.193.0/24
 45.135.194.0/24
@@ -4080,7 +4097,6 @@
 103.95.180.0/22
 103.100.156.0/22
 103.101.85.0/24
-103.102.236.0/22
 103.104.0.0/21
 103.106.160.0/22
 103.107.20.0/22
@@ -4095,6 +4111,7 @@
 103.118.241.0/24
 103.118.244.0/22
 103.118.246.0/24
+103.119.0.0/22
 103.122.223.0/24
 103.133.136.0/23
 103.146.208.0/23
@@ -4130,6 +4147,7 @@
 103.228.196.0/22
 103.229.124.0/22
 103.230.24.0/22
+103.231.12.0/22
 103.232.200.0/22
 103.236.32.0/22
 103.237.86.0/23
@@ -4718,7 +4736,6 @@
 194.180.64.0/20
 195.24.237.0/24
 195.96.32.0/19
-195.133.16.0/24
 195.162.249.0/24
 195.162.250.0/23
 195.162.252.0/24
@@ -5480,7 +5497,7 @@
 # SBL: SBL688015
 # RIR: ripencc
 # type: metadata
-# timestamp: 1797863204
+# timestamp: 1797944204
 # size: 5738
 # records: 91
 # copyright: (c) 2026 The Spamhaus Project SLU
